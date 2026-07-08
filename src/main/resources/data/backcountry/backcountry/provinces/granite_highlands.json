@@ -1,0 +1,25 @@
+{
+	"id": "backcountry:granite_highlands",
+	"name": "Granite Highlands",
+	"status": "alpha_target",
+	"inspired_by": [
+		"Yosemite National Park",
+		"Kings Canyon National Park",
+		"Sequoia National Park",
+		"Inyo National Forest"
+	],
+	"identity": "Massive pale-stone wilderness with long forested approaches, glacial valleys, cliffs, domes, waterfalls, and alpine basins.",
+	"terrain_targets": {
+		"sea_level": 64,
+		"typical_major_peaks": [320, 430],
+		"exceptional_peaks": [430, 500],
+		"absolute_terrain_max": 500
+	},
+	"design_rules": [
+		"scale_before_spectacle",
+		"province_before_biome",
+		"visual_authenticity_over_literal_blocks",
+		"survival_first_world_generation",
+		"natural_transitions"
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "backcountry",
+	"version": "${version}",
+	"name": "Backcountry",
+	"description": "Believable, large-scale wilderness world generation built around provinces, gradual transitions, and exploration on foot.",
+	"authors": [
+		"Owen Bard"
+	],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/backcountry/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.owenbard.backcountry.Backcountry"
+		],
+		"client": [
+			"com.owenbard.backcountry.client.BackcountryClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

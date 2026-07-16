@@ -12,6 +12,7 @@ import com.owenbard.backcountry.surface.SurfacePalette;
 import com.owenbard.backcountry.terrain.ElevationRange;
 import com.owenbard.backcountry.terrain.TerrainProfile;
 import com.owenbard.backcountry.vegetation.VegetationProfile;
+import java.util.ArrayList;
 import java.util.List;
 
 public final class GraniteHighlandsProvince {
@@ -19,6 +20,13 @@ public final class GraniteHighlandsProvince {
 	}
 
 	public static ProvinceDefinition create() {
+		List<BlockPaletteEntry> graniteBlocks = new ArrayList<>();
+		graniteBlocks.add(new BlockPaletteEntry("minecraft:stone", "primary cool-gray mass"));
+		graniteBlocks.add(new BlockPaletteEntry("minecraft:andesite", "subtle weathered variation"));
+		graniteBlocks.add(new BlockPaletteEntry("minecraft:diorite", "limited pale highlights"));
+		graniteBlocks.add(new BlockPaletteEntry("minecraft:gravel", "talus, scree, and stream edges"));
+		graniteBlocks.add(new BlockPaletteEntry("minecraft:moss_block", "wet cracks and forest floor accents"));
+
 		return new ProvinceDefinition(
 			Backcountry.id("granite_highlands"),
 			"Granite Highlands",
@@ -52,13 +60,7 @@ public final class GraniteHighlandsProvince {
 			),
 			new SurfacePalette(
 				"Pale Sierra granite impression using Minecraft's existing stone palette.",
-				List.of(
-					new BlockPaletteEntry("minecraft:stone", "primary cool-gray mass"),
-					new BlockPaletteEntry("minecraft:andesite", "subtle weathered variation"),
-					new BlockPaletteEntry("minecraft:diorite", "limited pale highlights"),
-					new BlockPaletteEntry("minecraft:gravel", "talus, scree, and stream edges"),
-					new BlockPaletteEntry("minecraft:moss_block", "wet cracks and forest floor accents")
-				),
+				graniteBlocks,
 				"Do not default to the vanilla Granite block just because of its name."
 			),
 			new FeatureGenerationPlan(

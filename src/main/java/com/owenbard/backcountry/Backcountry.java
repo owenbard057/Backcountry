@@ -1,6 +1,7 @@
 package com.owenbard.backcountry;
 
 import com.owenbard.backcountry.core.BackcountryCore;
+import java.util.Objects;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
@@ -16,6 +17,6 @@ public final class Backcountry implements ModInitializer {
 	}
 
 	public static Identifier id(String path) {
-		return Identifier.fromNamespaceAndPath(MOD_ID, path);
+		return Identifier.fromNamespaceAndPath(MOD_ID, Objects.requireNonNull(path, "path"));
 	}
 }

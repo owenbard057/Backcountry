@@ -12,6 +12,9 @@ This is the initial mod skeleton. It sets up:
 - Main and client Fabric entrypoints
 - A Backcountry package layout for core, province, terrain, climate, hydrology, vegetation, features, and surface palettes
 - One alpha province definition scaffold: Granite Highlands
+- A first Province Engine: deterministic province placement and smooth multi-neighbor blending across a configurable grid (see `docs/ARCHITECTURE.md`).
+- A first Terrain Engine: elevation, mountain ranges, valley/basic-river corridors, and fine roughness, composed from independent noise layers per province and blended smoothly across province boundaries (see `docs/ARCHITECTURE.md`).
+- A first Climate Engine: per-position temperature and moisture derived from each province's baseline climate plus the actual generated terrain (elevation, mountain exposure, valley shelter), with an elevation-driven foothill-to-alpine zonation (see `docs/ARCHITECTURE.md`). None of these three engines are wired into real world generation yet.
 - Vision and architecture notes in `docs/`
 
 ## Requirements

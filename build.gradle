@@ -6,6 +6,10 @@ plugins {
 version = project.mod_version
 group = project.maven_group
 
+// Use a local temp build directory to avoid OneDrive/Windows file locking issues
+// that can prevent Gradle from deleting stale build outputs during clean.
+buildDir = file("${System.getProperty('java.io.tmpdir')}/backcountry-build")
+
 base {
 	archivesName = project.archives_base_name
 }

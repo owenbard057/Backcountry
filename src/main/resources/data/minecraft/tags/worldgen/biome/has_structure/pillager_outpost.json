@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:montane_forest",
+    "backcountry_wilds:subalpine",
+    "backcountry_wilds:northern_mixed_forest",
+    "backcountry_wilds:northern_conifer_forest",
+    "backcountry_wilds:northern_rocky_uplands",
+    "backcountry_wilds:northern_wetland",
+    "backcountry_wilds:red_transition_0",
+    "backcountry_wilds:red_transition_1",
+    "backcountry_wilds:red_transition_2",
+    "backcountry_wilds:red_transition_3",
+    "backcountry_wilds:red_transition_4",
+    "backcountry_wilds:red_transition_5",
+    "backcountry_wilds:snowy_plains",
+    "backcountry_wilds:snowy_northern_forest"
+  ]
+}

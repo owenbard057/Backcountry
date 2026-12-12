@@ -1,0 +1,60 @@
+{
+  "id": "backcountry_wilds:meadow_plains",
+  "name": "Meadow & Plains",
+  "schema_version": 1,
+  "advanced_terrain": {
+    "recipe": "meadow",
+    "enabled": true
+  },
+  "climate": {
+    "temperature": 0.72,
+    "moisture": 0.58
+  },
+  "canopy_density": 0.06,
+  "terrain_targets": {
+    "roughness": 0.12,
+    "valley_scale": 0.6,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      90,
+      125
+    ],
+    "exceptional_peaks": [
+      125,
+      150
+    ],
+    "absolute_terrain_max": 165
+  },
+  "terrain_detail": {
+    "ruggedness": 0.08,
+    "erosion_depth": 3,
+    "gully_depth": 1,
+    "ridge_strength": 0.1,
+    "ridge_sharpness": 2,
+    "cliff_strength": 0.05,
+    "talus_strength": 0,
+    "warp_strength": 25,
+    "glacial_influence": 0,
+    "rock_resistance": 0.65,
+    "runoff": 0.8,
+    "channel_threshold": 24,
+    "deposition": 0.45,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 750,
+        "amplitude": 2
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 190,
+        "amplitude": 0.8
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 48,
+        "amplitude": 0.15
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "backcountry_wilds:tropical_archipelago",
+  "name": "Tropical Archipelago",
+  "schema_version": 1,
+  "advanced_terrain": {"recipe": "tropical", "enabled": true},
+  "climate": {
+    "temperature": 0.94,
+    "moisture": 0.92
+  },
+  "canopy_density": 0.94,
+  "terrain_targets": {
+    "roughness": 0.65,
+    "valley_scale": 0.75,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      180,
+      285
+    ],
+    "exceptional_peaks": [
+      285,
+      330
+    ],
+    "absolute_terrain_max": 410
+  },
+  "terrain_detail": {
+    "ruggedness": 0.65,
+    "erosion_depth": 27,
+    "gully_depth": 14,
+    "ridge_strength": 0.45,
+    "ridge_sharpness": 3.7,
+    "cliff_strength": 0.5,
+    "talus_strength": 0.25,
+    "warp_strength": 32,
+    "glacial_influence": 0,
+    "rock_resistance": 0.65,
+    "runoff": 0.95,
+    "channel_threshold": 14,
+    "deposition": 0.28,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 220,
+        "amplitude": 15
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 65,
+        "amplitude": 6
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 22,
+        "amplitude": 1.8
+      }
+    ]
+  }
+}

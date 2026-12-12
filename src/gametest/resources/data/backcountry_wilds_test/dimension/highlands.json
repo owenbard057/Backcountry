@@ -1,0 +1,4 @@
+{
+  "type": "backcountry_wilds:overworld",
+  "generator": {"type": "backcountry_wilds:granite_highlands", "settings": "minecraft:overworld"}
+}

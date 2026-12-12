@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:subalpine",
+    "backcountry_wilds:alpine",
+    "backcountry_wilds:snowy_subalpine"
+  ]
+}

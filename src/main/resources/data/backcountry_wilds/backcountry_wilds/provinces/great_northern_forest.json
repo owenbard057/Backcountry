@@ -1,0 +1,63 @@
+{
+  "id": "backcountry_wilds:great_northern_forest",
+  "name": "Great Northern Forest",
+  "schema_version": 1,
+  "advanced_terrain": {"recipe": "northern", "enabled": true},
+  "climate": {
+    "temperature": 0.66,
+    "moisture": 0.72
+  },
+  "canopy_density": 0.74,
+  "placement": {
+    "core_radius": 5400,
+    "transition_width": 1150,
+    "major_water_chance": 0.72,
+    "inland_chance": 0.28
+  },
+  "terrain_targets": {
+    "roughness": 0.32,
+    "valley_scale": 0.7,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      150,
+      200
+    ],
+    "exceptional_peaks": [
+      200,
+      245
+    ],
+    "absolute_terrain_max": 260
+  },
+  "terrain_detail": {
+    "ruggedness": 0.2,
+    "erosion_depth": 6,
+    "gully_depth": 3,
+    "ridge_strength": 0.2,
+    "ridge_sharpness": 2,
+    "cliff_strength": 0.3,
+    "talus_strength": 0.3,
+    "warp_strength": 25,
+    "glacial_influence": 0.25,
+    "rock_resistance": 0.65,
+    "runoff": 0.8,
+    "channel_threshold": 24,
+    "deposition": 0.45,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 450,
+        "amplitude": 5
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 140,
+        "amplitude": 2
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 32,
+        "amplitude": 0.5
+      }
+    ]
+  }
+}

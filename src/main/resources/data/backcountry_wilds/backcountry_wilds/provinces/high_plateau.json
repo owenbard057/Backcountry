@@ -1,0 +1,56 @@
+{
+  "id": "backcountry_wilds:high_plateau",
+  "name": "High Plateau",
+  "schema_version": 1,
+  "climate": {
+    "temperature": 0.5,
+    "moisture": 0.55
+  },
+  "canopy_density": 0.46,
+  "terrain_targets": {
+    "roughness": 0.37,
+    "valley_scale": 0.56,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      208,
+      254
+    ],
+    "exceptional_peaks": [
+      254,
+      280
+    ],
+    "absolute_terrain_max": 295
+  },
+  "terrain_detail": {
+    "ruggedness": 0.35,
+    "erosion_depth": 10,
+    "gully_depth": 4,
+    "ridge_strength": 0.23,
+    "ridge_sharpness": 2,
+    "cliff_strength": 0.48,
+    "talus_strength": 0.28,
+    "warp_strength": 22,
+    "glacial_influence": 0,
+    "rock_resistance": 0.72,
+    "runoff": 0.63,
+    "channel_threshold": 25,
+    "deposition": 0.34,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 590,
+        "amplitude": 4
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 185,
+        "amplitude": 1.5
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 45,
+        "amplitude": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,3642 @@
+{
+  "format": 2,
+  "pieces": [
+    {
+      "id": "granite_slab_steps",
+      "category": "OUTCROP",
+      "scale": "SMALL",
+      "anchor": "SLOPE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "granite_highlands": 1.8,
+        "northern_divide": 0.4,
+        "cascade_wilderness": 1.4400000000000002
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.15,
+          0.9
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0.15,
+          1
+        ],
+        "forest": [
+          0,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            5,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            5,
+            0,
+            3
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            -2
+          ],
+          "size": [
+            2,
+            2,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            6,
+            0,
+            -3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "granite_split_erratics",
+      "category": "BOULDER",
+      "scale": "SMALL",
+      "anchor": "SURFACE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "granite_highlands": 1.8,
+        "great_northern_forest": 0.6,
+        "cascade_wilderness": 0.6
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.8
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -3,
+            0,
+            0
+          ],
+          "size": [
+            3,
+            5,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            3,
+            0,
+            1
+          ],
+          "size": [
+            2,
+            4,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            6,
+            0,
+            -4
+          ],
+          "size": [
+            1,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -6,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "granite_weathered_gathering",
+      "category": "BOULDER",
+      "scale": "MEDIUM",
+      "anchor": "SURFACE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "granite_highlands": 1.8,
+        "great_northern_forest": 0.3,
+        "cascade_wilderness": 0.3
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.6
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -7,
+            0,
+            -3
+          ],
+          "size": [
+            3,
+            4,
+            3
+          ],
+          "shape": "ROUNDED",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            0,
+            0,
+            2
+          ],
+          "size": [
+            5,
+            5,
+            3
+          ],
+          "shape": "ROUNDED",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            8,
+            0,
+            -5
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            14,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -13,
+            0,
+            5
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            5,
+            0,
+            10
+          ],
+          "size": [
+            1,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -2,
+            0,
+            -10
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "granite_jointed_bed",
+      "category": "OUTCROP",
+      "scale": "MEDIUM",
+      "anchor": "RIDGE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "granite_highlands": 2,
+        "northern_divide": 0.3,
+        "cascade_wilderness": 1.6
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.12,
+          1
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0.25,
+          1
+        ],
+        "forest": [
+          0,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -11,
+            0,
+            -1
+          ],
+          "size": [
+            5,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            2
+          ],
+          "size": [
+            6,
+            4,
+            3
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            10,
+            0,
+            -3
+          ],
+          "size": [
+            5,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            16,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -7,
+            0,
+            7
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "granite_forest_moss_toe",
+      "category": "BOULDER",
+      "scale": "SMALL",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "granite_highlands": 1.6,
+        "great_northern_forest": 0.5,
+        "cascade_wilderness": 0.5
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.45
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.5,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.2,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            4,
+            4,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            5,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -3,
+            0,
+            -3
+          ],
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.7,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            4,
+            0,
+            -3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.5,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "granite_erratic_field",
+      "category": "BOULDER",
+      "scale": "LARGE",
+      "anchor": "SURFACE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2.4,
+      "rarity": 0.8,
+      "spacing": 80,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "granite_highlands": 2,
+        "cascade_wilderness": 1.6
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.48
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          24
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.65
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -35,
+            0,
+            -3
+          ],
+          "size": [
+            3,
+            4,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -26,
+            0,
+            8
+          ],
+          "size": [
+            3,
+            3,
+            3
+          ],
+          "shape": "ROUNDED",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -19,
+            0,
+            -8
+          ],
+          "size": [
+            4,
+            5,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -9,
+            0,
+            3
+          ],
+          "size": [
+            5,
+            5,
+            3
+          ],
+          "shape": "ROUNDED",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            3,
+            0,
+            -5
+          ],
+          "size": [
+            4,
+            4,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            14,
+            0,
+            7
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            23,
+            0,
+            -9
+          ],
+          "size": [
+            4,
+            4,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            34,
+            0,
+            2
+          ],
+          "size": [
+            3,
+            4,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            41,
+            0,
+            10
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            15
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            20,
+            0,
+            17
+          ],
+          "size": [
+            1,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -24,
+            0,
+            -17
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "divide_cliffbase_chute",
+      "category": "TALUS",
+      "scale": "MEDIUM",
+      "anchor": "CLIFF_BASE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "northern_divide": 2,
+        "granite_highlands": 0.4,
+        "cascade_wilderness": 0.32000000000000006
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.1,
+          1.1
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          1,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.2
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": true
+      },
+      "components": [
+        {
+          "offset": [
+            -12,
+            0,
+            0
+          ],
+          "size": [
+            3,
+            4,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            -3
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            3,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            3,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            10,
+            0,
+            -4
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            17,
+            0,
+            4
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            21,
+            0,
+            -2
+          ],
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            8,
+            0,
+            5
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.8,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "divide_broken_cirque_apron",
+      "category": "TALUS",
+      "scale": "LARGE",
+      "anchor": "CLIFF_BASE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2.4,
+      "rarity": 0.8,
+      "spacing": 80,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "northern_divide": 2,
+        "granite_highlands": 0.3,
+        "cascade_wilderness": 0.24
+      },
+      "rules": {
+        "elevation": [
+          190,
+          480
+        ],
+        "slope": [
+          0.12,
+          1.15
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          1,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.15
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": true
+      },
+      "components": [
+        {
+          "offset": [
+            -38,
+            0,
+            -2
+          ],
+          "size": [
+            4,
+            5,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -28,
+            0,
+            -8
+          ],
+          "size": [
+            3,
+            4,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -23,
+            0,
+            7
+          ],
+          "size": [
+            4,
+            3,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -16,
+            0,
+            -2
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -8,
+            0,
+            6
+          ],
+          "size": [
+            3,
+            3,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -2,
+            0,
+            -6
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            9,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            15,
+            0,
+            -7
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            23,
+            0,
+            5
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            32,
+            0,
+            -3
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            43,
+            0,
+            5
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            0,
+            0,
+            12
+          ],
+          "size": [
+            2,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            22,
+            0,
+            -13
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            -14,
+            0,
+            -14
+          ],
+          "size": [
+            3,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            34,
+            0,
+            11
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "divide_alpine_block_garden",
+      "category": "ALPINE",
+      "scale": "MEDIUM",
+      "anchor": "ALPINE_SLOPE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "northern_divide": 1.8,
+        "granite_highlands": 0.7,
+        "cascade_wilderness": 0.5599999999999999
+      },
+      "rules": {
+        "elevation": [
+          265,
+          480
+        ],
+        "slope": [
+          0.06,
+          0.8
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0.3,
+          1
+        ],
+        "forest": [
+          0,
+          0.08
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -16,
+            0,
+            -3
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -7,
+            0,
+            4
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "size": [
+            4,
+            4,
+            3
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            7,
+            0,
+            5
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            17,
+            0,
+            -3
+          ],
+          "size": [
+            2,
+            2,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            4,
+            0,
+            -9
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -12,
+            0,
+            10
+          ],
+          "size": [
+            1,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "divide_windswept_rock_field",
+      "category": "ALPINE",
+      "scale": "LARGE",
+      "anchor": "ALPINE_SLOPE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2.4,
+      "rarity": 0.8,
+      "spacing": 80,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "northern_divide": 1.8,
+        "granite_highlands": 0.8,
+        "cascade_wilderness": 0.6400000000000001
+      },
+      "rules": {
+        "elevation": [
+          280,
+          480
+        ],
+        "slope": [
+          0.08,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0.5,
+          1
+        ],
+        "forest": [
+          0,
+          0.04
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -41,
+            0,
+            -1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -31,
+            0,
+            8
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -20,
+            0,
+            -9
+          ],
+          "size": [
+            2,
+            3,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -10,
+            0,
+            5
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "size": [
+            4,
+            3,
+            3
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            12,
+            0,
+            7
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            23,
+            0,
+            -6
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            34,
+            0,
+            2
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            42,
+            0,
+            -10
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            -14
+          ],
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            7,
+            0,
+            16
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.7,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            -18,
+            0,
+            16
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.6,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "northern_fallen_timber",
+      "category": "DEADWOOD",
+      "scale": "SMALL",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        0
+      ],
+      "provinces": {
+        "great_northern_forest": 2,
+        "granite_highlands": 0.6,
+        "cascade_wilderness": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.28
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.25,
+          0.85
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.3,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            8,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -6,
+            0,
+            2
+          ],
+          "size": [
+            1,
+            1,
+            3
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            5,
+            0,
+            -2
+          ],
+          "size": [
+            2,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            3,
+            0,
+            2
+          ],
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "LITTER",
+          "optional": 0.8,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            -2
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.5,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "northern_crossed_deadfall",
+      "category": "DEADWOOD",
+      "scale": "MEDIUM",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        0
+      ],
+      "provinces": {
+        "great_northern_forest": 2,
+        "granite_highlands": 0.4,
+        "cascade_wilderness": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.24
+        ],
+        "curvature": [
+          -0.015,
+          10
+        ],
+        "moisture": [
+          0.35,
+          0.9
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.42,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -6,
+            0,
+            0
+          ],
+          "size": [
+            9,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            6,
+            0,
+            3
+          ],
+          "size": [
+            0,
+            1,
+            8
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            12,
+            0,
+            -4
+          ],
+          "size": [
+            3,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.85,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -11,
+            0,
+            2
+          ],
+          "size": [
+            1,
+            1,
+            4
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            2,
+            0,
+            -6
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "LITTER",
+          "optional": 0.85,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "northern_fern_hollow",
+      "category": "UNDERSTORY",
+      "scale": "SMALL",
+      "anchor": "VALLEY",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        0
+      ],
+      "provinces": {
+        "great_northern_forest": 2,
+        "granite_highlands": 0.6,
+        "cascade_wilderness": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.3
+        ],
+        "curvature": [
+          0.015,
+          10
+        ],
+        "moisture": [
+          0.62,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.35,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -3,
+            0,
+            -2
+          ],
+          "size": [
+            3,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            4,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            -2,
+            0,
+            5
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 0.8,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -5
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.65,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            2,
+            2,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            2
+          ],
+          "size": [
+            3,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.75,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "northern_needle_rootbed",
+      "category": "FOREST_FLOOR",
+      "scale": "SMALL",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        0
+      ],
+      "provinces": {
+        "great_northern_forest": 2,
+        "granite_highlands": 0.5,
+        "cascade_wilderness": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0,
+          0.4
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.25,
+          0.85
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.5,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -3,
+            0,
+            0
+          ],
+          "size": [
+            3,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "LITTER",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            4,
+            0,
+            -2
+          ],
+          "size": [
+            2,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "LITTER",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            0,
+            0,
+            5
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "LITTER",
+          "optional": 0.8,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            2,
+            0,
+            2
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "SOIL",
+          "optional": 0.55,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            -3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.55,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "tropical_lush_rock_pocket",
+      "category": "BOULDER",
+      "scale": "SMALL",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "tropical_archipelago": 2
+      },
+      "rules": {
+        "elevation": [
+          70,
+          260
+        ],
+        "slope": [
+          0,
+          0.42
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.65,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.4,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -2,
+            0,
+            0
+          ],
+          "size": [
+            3,
+            4,
+            2
+          ],
+          "shape": "ROUNDED",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            4,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            -3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.65,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            2,
+            0,
+            -3
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 0.8,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            5,
+            0,
+            -1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.55,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "tropical_volcanic_tumble",
+      "category": "BOULDER",
+      "scale": "MEDIUM",
+      "anchor": "SLOPE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "tropical_archipelago": 2
+      },
+      "rules": {
+        "elevation": [
+          90,
+          340
+        ],
+        "slope": [
+          0.2,
+          0.9
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0.2,
+          1
+        ],
+        "forest": [
+          0,
+          0.45
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -13,
+            0,
+            -2
+          ],
+          "size": [
+            3,
+            4,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            4
+          ],
+          "size": [
+            4,
+            5,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            5,
+            0,
+            -2
+          ],
+          "size": [
+            3,
+            4,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            13,
+            0,
+            5
+          ],
+          "size": [
+            3,
+            3,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            19,
+            0,
+            -3
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -8,
+            0,
+            -9
+          ],
+          "size": [
+            1,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            4,
+            0,
+            8
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.65,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "tropical_jungle_deadwood",
+      "category": "DEADWOOD",
+      "scale": "SMALL",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        0
+      ],
+      "provinces": {
+        "tropical_archipelago": 2
+      },
+      "rules": {
+        "elevation": [
+          70,
+          250
+        ],
+        "slope": [
+          0,
+          0.28
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.65,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.45,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            7,
+            2,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -5,
+            0,
+            2
+          ],
+          "size": [
+            0,
+            1,
+            3
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            4,
+            0,
+            -2
+          ],
+          "size": [
+            2,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            -3
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 0.8,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            3,
+            0,
+            2
+          ],
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.6,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "tropical_fern_gully",
+      "category": "UNDERSTORY",
+      "scale": "MEDIUM",
+      "anchor": "VALLEY",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        0
+      ],
+      "provinces": {
+        "tropical_archipelago": 2
+      },
+      "rules": {
+        "elevation": [
+          70,
+          260
+        ],
+        "slope": [
+          0,
+          0.32
+        ],
+        "curvature": [
+          0.012,
+          10
+        ],
+        "moisture": [
+          0.68,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.4,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -12,
+            0,
+            -2
+          ],
+          "size": [
+            3,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            3
+          ],
+          "size": [
+            3,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            6,
+            0,
+            -4
+          ],
+          "size": [
+            3,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            14,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 0.9,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -10,
+            0,
+            4
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 0.6,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            7,
+            0,
+            4
+          ],
+          "size": [
+            1,
+            1,
+            4
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.65,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "canyon_ledge_debris",
+      "category": "OUTCROP",
+      "scale": "SMALL",
+      "anchor": "SLOPE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 18,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "red_canyon_country": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.2,
+          1
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          0.55
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.28
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -3,
+            0,
+            -1
+          ],
+          "size": [
+            4,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            4,
+            0,
+            2
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            7,
+            0,
+            -3
+          ],
+          "size": [
+            1,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -7,
+            0,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            1,
+            0,
+            4
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.7,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "canyon_cliff_toe_rubble",
+      "category": "TALUS",
+      "scale": "MEDIUM",
+      "anchor": "CLIFF_BASE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "red_canyon_country": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.1,
+          0.95
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          0.65
+        ],
+        "erosion": [
+          1,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.22
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": true
+      },
+      "components": [
+        {
+          "offset": [
+            -15,
+            0,
+            -1
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -7,
+            0,
+            4
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -3
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            10,
+            0,
+            2
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            18,
+            0,
+            -5
+          ],
+          "size": [
+            1,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            3,
+            0,
+            7
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.8,
+          "roughness": 0.24
+        }
+      ]
+    },
+    {
+      "id": "canyon_broken_lens",
+      "category": "OUTCROP",
+      "scale": "MEDIUM",
+      "anchor": "SLOPE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.92,
+      "spacing": 34,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "red_canyon_country": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.16,
+          0.9
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          0.58
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0.2,
+          1
+        ],
+        "forest": [
+          0,
+          0.22
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": false
+      },
+      "components": [
+        {
+          "offset": [
+            -14,
+            0,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -3,
+            0,
+            2
+          ],
+          "size": [
+            6,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            9,
+            0,
+            -2
+          ],
+          "size": [
+            5,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            18,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            6,
+            0,
+            6
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        }
+      ]
+    },
+    {
+      "id": "canyon_collapsed_shelf_field",
+      "category": "TALUS",
+      "scale": "LARGE",
+      "anchor": "CLIFF_BASE",
+      "conformity": "STRONG",
+      "mirror": true,
+      "weight": 2.4,
+      "rarity": 0.8,
+      "spacing": 80,
+      "burial": [
+        0,
+        2
+      ],
+      "provinces": {
+        "red_canyon_country": 2
+      },
+      "rules": {
+        "elevation": [
+          65,
+          460
+        ],
+        "slope": [
+          0.1,
+          0.8
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0,
+          0.55
+        ],
+        "erosion": [
+          1,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.12
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false,
+        "requiresCliffUpslope": true
+      },
+      "components": [
+        {
+          "offset": [
+            -39,
+            0,
+            -2
+          ],
+          "size": [
+            4,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -29,
+            0,
+            6
+          ],
+          "size": [
+            4,
+            2,
+            3
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -18,
+            0,
+            -6
+          ],
+          "size": [
+            4,
+            3,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -8,
+            0,
+            3
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -3
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            11,
+            0,
+            7
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            24,
+            0,
+            -4
+          ],
+          "size": [
+            4,
+            2,
+            2
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            35,
+            0,
+            4
+          ],
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            43,
+            0,
+            -7
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "ANGULAR",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.12
+        },
+        {
+          "offset": [
+            -12,
+            0,
+            11
+          ],
+          "size": [
+            2,
+            1,
+            1
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.7,
+          "roughness": 0.24
+        },
+        {
+          "offset": [
+            15,
+            0,
+            -12
+          ],
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 0.8,
+          "roughness": 0.24
+        }
+      ]
+    }
+  ]
+}

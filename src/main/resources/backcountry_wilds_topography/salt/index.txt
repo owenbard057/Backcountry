@@ -1,0 +1,4 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+salt_aragonite 208 135 48.1 117 1296 -83.5 Grayback Hills by Aragonite, Utah
+salt_crater_island 208 135 48.1 405 1294 66.2 Crater Island, Great Salt Lake Desert, Utah
+salt_cono_de_arita 208 165 11.5 124 3470 -88.1 Cono de Arita, Salar de Arizaro, Argentina

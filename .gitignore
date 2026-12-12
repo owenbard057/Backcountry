@@ -2,6 +2,7 @@
 
 .gradle/
 build/
+dist/
 out/
 classes/
 
@@ -38,3 +39,6 @@ hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
+
+# Engine diagnostics
+logs/

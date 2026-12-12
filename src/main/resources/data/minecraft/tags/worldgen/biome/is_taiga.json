@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:subalpine",
+    "backcountry_wilds:northern_conifer_forest",
+    "backcountry_wilds:montane_forest",
+    "backcountry_wilds:snowy_subalpine",
+    "backcountry_wilds:snowy_northern_forest",
+    "backcountry_wilds:snowy_montane_forest"
+  ]
+}

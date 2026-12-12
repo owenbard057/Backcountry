@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:monument",
+    "minecraft:shipwreck",
+    "minecraft:shipwreck_beached",
+    "minecraft:ocean_ruin_cold",
+    "minecraft:ocean_ruin_warm"
+  ]
+}

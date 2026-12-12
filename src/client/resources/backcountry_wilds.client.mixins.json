@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.owenbard.backcountry_wilds.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "DefaultWorldTypeMixin",
+    "TreeStyleButtonMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:river",
+    "backcountry_wilds:red_river",
+    "backcountry_wilds:mountain_lake",
+    "backcountry_wilds:frozen_river",
+    "backcountry_wilds:frozen_lake"
+  ]
+}

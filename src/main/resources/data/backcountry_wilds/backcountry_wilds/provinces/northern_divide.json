@@ -1,0 +1,57 @@
+{
+  "id": "backcountry_wilds:northern_divide",
+  "name": "Northern Divide",
+  "schema_version": 1,
+  "advanced_terrain": {"recipe": "divide", "enabled": true},
+  "climate": {
+    "temperature": 0.62,
+    "moisture": 0.65
+  },
+  "canopy_density": 0.69,
+  "terrain_targets": {
+    "roughness": 0.72,
+    "valley_scale": 0.85,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      330,
+      450
+    ],
+    "exceptional_peaks": [
+      450,
+      500
+    ],
+    "absolute_terrain_max": 1040
+  },
+  "terrain_detail": {
+    "ruggedness": 0.96,
+    "erosion_depth": 56,
+    "gully_depth": 26,
+    "ridge_strength": 0.95,
+    "ridge_sharpness": 4.5,
+    "cliff_strength": 0.9,
+    "talus_strength": 0.95,
+    "warp_strength": 65,
+    "glacial_influence": 0.9,
+    "rock_resistance": 0.85,
+    "runoff": 0.75,
+    "channel_threshold": 28,
+    "deposition": 0.2,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 240,
+        "amplitude": 36
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 65,
+        "amplitude": 11
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 19,
+        "amplitude": 3.5
+      }
+    ]
+  }
+}

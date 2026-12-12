@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:temperate_ocean",
+    "backcountry_wilds:cold_ocean",
+    "backcountry_wilds:frozen_ocean"
+  ]
+}

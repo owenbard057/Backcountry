@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:backcountry_wilds",
+    "backcountry_wilds:advanced_divide",
+    "backcountry_wilds:backcountry_wilds_legacy"
+  ]
+}

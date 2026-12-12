@@ -1,0 +1,123 @@
+{
+  "format": 1,
+  "profiles": [
+    {
+      "province": "granite_highlands",
+      "density": 0.87,
+      "ground": "MOSS",
+      "categories": {
+        "BOULDER": 1.55,
+        "OUTCROP": 1.35,
+        "DEADWOOD": 0.55,
+        "FOREST_FLOOR": 0.8,
+        "UNDERSTORY": 0.65,
+        "TALUS": 0.9,
+        "ALPINE": 1.1,
+        "RIPARIAN": 0.65
+      }
+    },
+    {
+      "province": "northern_divide",
+      "density": 0.9,
+      "ground": "SOIL",
+      "categories": {
+        "BOULDER": 1.15,
+        "OUTCROP": 1.55,
+        "DEADWOOD": 0.35,
+        "FOREST_FLOOR": 0.5,
+        "UNDERSTORY": 0.3,
+        "TALUS": 2.2,
+        "ALPINE": 2,
+        "RIPARIAN": 0.7
+      }
+    },
+    {
+      "province": "great_northern_forest",
+      "density": 0.94,
+      "ground": "MOSS",
+      "categories": {
+        "BOULDER": 0.8,
+        "OUTCROP": 0.35,
+        "DEADWOOD": 1.85,
+        "FOREST_FLOOR": 2,
+        "UNDERSTORY": 1.35,
+        "TALUS": 0.3,
+        "ALPINE": 0,
+        "RIPARIAN": 1.45
+      }
+    },
+    {
+      "province": "red_canyon_country",
+      "density": 0.58,
+      "ground": "SOIL",
+      "categories": {
+        "BOULDER": 1.15,
+        "OUTCROP": 2,
+        "DEADWOOD": 0.12,
+        "FOREST_FLOOR": 0.1,
+        "UNDERSTORY": 0.15,
+        "TALUS": 1.6,
+        "ALPINE": 0,
+        "RIPARIAN": 0.9
+      }
+    },
+    {
+      "province": "tropical_archipelago",
+      "density": 0.89,
+      "ground": "MOSS",
+      "categories": {
+        "BOULDER": 1,
+        "OUTCROP": 1.4,
+        "DEADWOOD": 1.05,
+        "FOREST_FLOOR": 1.3,
+        "UNDERSTORY": 2.1,
+        "TALUS": 0.4,
+        "ALPINE": 0,
+        "RIPARIAN": 1.1
+      }
+    },
+    {
+      "province": "meadow_plains",
+      "density": 0.65,
+      "ground": "MOSS",
+      "categories": {
+        "BOULDER": 0.06,
+        "OUTCROP": 0.03,
+        "DEADWOOD": 0.25,
+        "FOREST_FLOOR": 0.15,
+        "UNDERSTORY": 2,
+        "TALUS": 0,
+        "ALPINE": 0,
+        "RIPARIAN": 0.8
+      }
+    },
+    {
+      "province": "cascade_wilderness",
+      "density": 1.0,
+      "ground": "MOSS",
+      "categories": {
+        "BOULDER": 0.65,
+        "OUTCROP": 1.2,
+        "DEADWOOD": 1.65,
+        "FOREST_FLOOR": 1.85,
+        "UNDERSTORY": 1.7,
+        "TALUS": 1.25,
+        "ALPINE": 1.2,
+        "RIPARIAN": 1.8
+      }
+    },
+    {
+      "province": "ancient_rainforest",
+      "density": 0.98,
+      "ground": "MOSS",
+      "categories": {
+        "BOULDER": 0.7,
+        "OUTCROP": 1.0,
+        "DEADWOOD": 3.5,
+        "FOREST_FLOOR": 2.4,
+        "UNDERSTORY": 2.8,
+        "RIPARIAN": 2.6
+      }
+    }
+  ]
+}

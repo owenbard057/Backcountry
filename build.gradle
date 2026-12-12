@@ -8,22 +8,24 @@ group = project.maven_group
 
 // Use a local temp build directory to avoid OneDrive/Windows file locking issues
 // that can prevent Gradle from deleting stale build outputs during clean.
-buildDir = file("${System.getProperty('java.io.tmpdir')}/backcountry-build")
+buildDir = file("${System.getProperty('java.io.tmpdir')}/backcountry_wilds-build")
 
 base {
 	archivesName = project.archives_base_name
 }
 
 repositories {
-	// Add repositories here only when Backcountry intentionally adopts another mod dependency.
-	// Loom already provides the repositories needed for Minecraft, Fabric Loader, and Fabric API.
+	exclusiveContent {
+		forRepository { maven { url = uri('https://api.modrinth.com/maven') } }
+		filter { includeModule('maven.modrinth', 'Xs0XTOVv') }
+	}
 }
 
 loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"backcountry" {
+		"backcountry_wilds" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}
@@ -34,6 +36,7 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	compileOnly('maven.modrinth:Xs0XTOVv:LTP8vW3B') { transitive = false }
 }
 
 processResources {
@@ -65,6 +68,97 @@ jar {
 	}
 }
 
+// buildDir (above) is redirected to the OS temp folder to dodge OneDrive file-locking issues,
+// which means the finished jar no longer lands in the conventional <project>/build/libs/ -- it's
+// out in the temp folder instead, easy to lose track of. This task copies the final jar(s) back
+// into a stable, project-local dist/ folder after every build. It's a single one-shot file copy
+// at the very end, not a repeated compile/delete cycle, so it does not reintroduce the OneDrive
+// locking problem that motivated the buildDir redirect in the first place.
+tasks.register("copyModJar", Copy) {
+	group = "build"
+	description = "Copies the built mod jar(s) out of the temp build directory into dist/ so they're easy to find."
+	dependsOn tasks.named("jar"), tasks.named("sourcesJar")
+	from(tasks.named("jar"))
+	from(tasks.named("sourcesJar"))
+	into(layout.projectDirectory.dir("dist"))
+}
+
+tasks.named("build") {
+	dependsOn("copyModJar")
+}
+
+tasks.register("engineTest", JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.owenbard.backcountry_wilds.WorldgenRegression'
+    workingDir = projectDir
+    maxHeapSize = project.hasProperty('engineHeap') ? project.property('engineHeap') : '2G'
+    if (project.hasProperty('engineScope')) args(project.property('engineScope'))
+    if (project.hasProperty('engineJvm')) jvmArgs project.property('engineJvm').toString().split(' ')
+    // Developer-only: -PengineJfr=build/perf/x.jfr records a profile of the engine run.
+    if (project.hasProperty('engineJfr')) jvmArgs "-XX:FlightRecorderOptions:stackdepth=1024", "-XX:StartFlightRecording=filename=${project.property('engineJfr')},settings=profile,dumponexit=true"
+}
+tasks.named("check") { dependsOn("engineTest") }
+tasks.named("test") { failOnNoDiscoveredTests = false }
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = "backcountry_wilds-test"
+        enableGameTests = true
+        enableClientGameTests = true
+        clearRunDirectory = false
+    }
+}
+dependencies {
+    gametestCompileOnly('maven.modrinth:Xs0XTOVv:LTP8vW3B') { transitive = false }
+}
+if(project.hasProperty('showcase')) {
+    tasks.named('processGametestResources') { exclude 'data/*/dimension/**' }
+}
+
+// A fresh sandbox per headless run prevents stale chunks from a previous generator revision.
+// Older test worlds remain available for inspection; player saves are outside this directory.
+loom.runs.gameTest {
+    vmArg "-Dfabric-api.gametest.report-file=reports/test-results.xml"
+    // Minecraft's selector stops at invalid characters (including uppercase), silently
+    // turning old Java-class filters into a vanilla wildcard. Require complete IDs.
+    if(project.hasProperty('testFilter') && !(project.property('testFilter') ==~ /[a-z0-9_.*?:\/\-]+/))
+        throw new GradleException("testFilter must use registered lowercase IDs, e.g. backcountry_wilds-test:advanced_terrain_game_test_*")
+    if(project.hasProperty('probeGameTest')) vmArg "-Dbackcountry_wilds.probeGameTest=true"
+    if(project.hasProperty('profileTerrain')) vmArg "-Dbackcountry_wilds.profileTerrain=true"
+    if(project.hasProperty('profileJfr')) vmArg "-XX:StartFlightRecording=filename=${project.property('profileJfr')},settings=profile,dumponexit=true"
+    if(project.hasProperty('testFilter')) vmArg "-Dfabric-api.gametest.filter=${project.property('testFilter')}"
+    vmArg "-Xmx4G"
+    vmArg "-XX:ActiveProcessorCount=4"
+    runDir "build/run/gameTest-${System.currentTimeMillis()}"
+}
+loom.runs.clientGameTest {
+    vmArg(project.hasProperty('showcase') ? "-Xmx${project.findProperty('showcaseHeap') ?: '7G'}" : "-Xmx4G")
+    vmArg(project.hasProperty('showcase') ? "-XX:ActiveProcessorCount=8" : "-XX:ActiveProcessorCount=4")
+    if(project.hasProperty('visualEnvironmentRevision')) vmArg "-Dbackcountry_wilds.visualEnvironmentRevision=${project.property('visualEnvironmentRevision')}"
+    if(project.hasProperty('visualProvince')) vmArg "-Dbackcountry_wilds.visualProvince=${project.property('visualProvince')}"
+    if(project.hasProperty('visualTerrainRevision')) vmArg "-Dbackcountry_wilds.visualTerrainRevision=${project.property('visualTerrainRevision')}"
+    if(project.hasProperty('visualSites')) vmArg "-Dbackcountry_wilds.visualSites=${project.property('visualSites')}"
+    if(project.hasProperty('terrainLayers')) vmArg "-Dbackcountry_wilds.terrainLayers=${project.property('terrainLayers')}"
+    if(project.hasProperty('advancedLayers')) vmArg "-Dbackcountry_wilds.advancedLayers=${project.property('advancedLayers')}"
+    if(project.hasProperty('advancedVisualDistance')) vmArg "-Dbackcountry_wilds.advancedVisualDistance=${project.property('advancedVisualDistance')}"
+    if(project.hasProperty('uniformTerrain')) vmArg "-Dbackcountry_wilds.uniformTerrain=true"
+    if(project.hasProperty('visualSeeds')) vmArg "-Dbackcountry_wilds.visualSeeds=${project.property('visualSeeds')}"
+    if(project.hasProperty('visualRunDir')) runDir project.property('visualRunDir')
+    if(project.hasProperty('showcase')) {
+        vmArg "-XX:+UseZGC"
+        programArg "--width"
+        programArg "3840"
+        programArg "--height"
+        programArg "2160"
+        vmArg "-Dbackcountry_wilds.showcaseWarmTicks=${project.findProperty('showcaseWarmTicks') ?: 120}"
+        vmArg "-Dbackcountry_wilds.showcaseFarDistance=${project.findProperty('showcaseFarDistance') ?: 760}"
+        if(project.hasProperty('showcaseSeed')) vmArg "-Dbackcountry_wilds.showcaseSeed=${project.property('showcaseSeed')}"
+        if(project.hasProperty('showcaseResume')) vmArg "-Dbackcountry_wilds.showcaseResume=true"
+    }
+}
+
 publishing {
 	publications {
 		create("mavenJava", MavenPublication) {
@@ -75,4 +169,76 @@ publishing {
 	repositories {
 		// Add publication repositories here when Backcountry has a release destination.
 	}
+}
+
+// Developer-only top-down renderer: -PlookArgs="seed revision cx cz span step outDir [surface]"
+tasks.register("terrainLook", JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.owenbard.backcountry_wilds.TerrainLook'
+    workingDir = projectDir
+    maxHeapSize = '6G'
+    if (project.hasProperty('lookArgs')) args(project.property('lookArgs').toString().split(' '))
+}
+
+// Developer-only: writes the test runtime classpath for jshell probes.
+tasks.register("writeTestClasspath") {
+    dependsOn testClasses
+    doLast { file("build/test-classpath.txt").text = sourceSets.test.runtimeClasspath.asPath }
+}
+
+// Developer-only: -PprobeArgs="seed terrain cx cz span step out.csv"
+tasks.register("summitProbe", JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.owenbard.backcountry_wilds.SummitProbe'
+    workingDir = projectDir
+    maxHeapSize = '4G'
+    if (project.hasProperty('probeArgs')) args(project.property('probeArgs').toString().split(' '))
+}
+
+// Developer-only: builds real-topography templates in a staging directory from open DEM tiles.
+tasks.register("topoTemplates", JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.owenbard.backcountry_wilds.TopoTemplateBuilder'
+    workingDir = projectDir
+    maxHeapSize = '2G'
+    if (project.findProperty('topoSet') == 'regional21') {
+        args('--regional', 'src/test/resources/backcountry_wilds_topography/regional21.tsv',
+            'build/topo-regional21', 'build/topo-preview/regional21', 'build/dem-cache')
+    } else {
+        args('build/topo-staging/ranges', 'build/topo-preview', 'build/dem-cache', 'build/topo-staging/canyons')
+        ['topo.v2', 'topo.set'].each { name ->
+            def value = System.getProperty(name)
+            if (value != null) systemProperty(name, value)
+        }
+    }
+}
+
+// Developer-only: -PprobeArgs="seed terrain" lists ranges and their templates.
+tasks.register("topoProbe", JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.owenbard.backcountry_wilds.TopoRangeProbe'
+    workingDir = projectDir
+    maxHeapSize = '4G'
+    if (project.hasProperty('probeArgs')) args(project.property('probeArgs').toString().split(' '))
+}
+
+// Developer-only: -PlookArgs="seed terrain cx cz span step out.png" relief map with contours.
+tasks.register("topoLook", JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.owenbard.backcountry_wilds.TopoLook'
+    workingDir = projectDir
+    maxHeapSize = '6G'
+    if (project.hasProperty('lookArgs')) args(project.property('lookArgs').toString().split(' '))
+}
+
+// Load-time reproduction: ./gradlew runClient -PperfRunDir=runperf -PquickPlay=<world folder> [-PclientHeap=12G]
+loom.runs.client {
+    if(project.hasProperty('perfRunDir')) runDir project.property('perfRunDir').toString()
+    if(project.hasProperty('quickPlay')) programArgs '--quickPlaySingleplayer', project.property('quickPlay').toString()
+    if(project.hasProperty('clientHeap')) vmArg "-Xmx${project.property('clientHeap')}"
 }

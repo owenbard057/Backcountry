@@ -1,0 +1,11 @@
+{
+  "type": "backcountry_wilds:overworld",
+  "generator": {
+    "type": "backcountry_wilds:granite_highlands",
+    "settings": "minecraft:overworld",
+    "province": "ancient_rainforest",
+    "layout_revision": 6,
+    "environment_revision": 8,
+    "terrain_revision": 5
+  }
+}

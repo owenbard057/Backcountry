@@ -1,0 +1,57 @@
+{
+  "id": "backcountry_wilds:red_canyon_country",
+  "name": "Red Canyon Country",
+  "schema_version": 1,
+  "advanced_terrain": {"recipe": "red", "enabled": true},
+  "climate": {
+    "temperature": 0.93,
+    "moisture": 0.18
+  },
+  "canopy_density": 0.015,
+  "terrain_targets": {
+    "roughness": 0.4,
+    "valley_scale": 0.9,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      180,
+      270
+    ],
+    "exceptional_peaks": [
+      270,
+      350
+    ],
+    "absolute_terrain_max": 360
+  },
+  "terrain_detail": {
+    "ruggedness": 0.82,
+    "erosion_depth": 64,
+    "gully_depth": 28,
+    "ridge_strength": 0.65,
+    "ridge_sharpness": 3.8,
+    "cliff_strength": 0.95,
+    "talus_strength": 0.8,
+    "warp_strength": 70,
+    "glacial_influence": 0.05,
+    "rock_resistance": 0.55,
+    "runoff": 0.18,
+    "channel_threshold": 48,
+    "deposition": 0.3,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 270,
+        "amplitude": 26
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 75,
+        "amplitude": 9
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 22,
+        "amplitude": 4
+      }
+    ]
+  }
+}

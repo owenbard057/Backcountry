@@ -1,0 +1,12 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+raja_ampat 208 139 43.2692308 165.267534 -8.12336922 5.00000000 Raja Ampat: Wayag Lagoon and the King's Crown
+zhangjiajie 208 166 48.0769231 804.369385 422.999268 25.0000000 Zhangjiajie: Yuanjiajie and Golden Whip Stream
+ha_long_bay_cat_ba 208 128 62.5000000 241.179470 -34.8810234 45.0000000 Hạ Long Bay–Cát Bà: Lan Hạ Bay
+napali 208 162 43.2692308 1440.01059 -158.130341 -38.0000000 Nāpali Coast: Kalalau Valley
+el_yunque 208 156 38.4615385 972.728151 20.4701519 70.0000000 El Yunque: upper Río Mameyes and Bisley
+rock_islands_palau 208 166 48.0769231 220.239411 -11.1817484 30.0000000 Palau Rock Islands: southern Ngeruktabel
+mu_ko_ang_thong 208 156 38.4615385 383.784863 -13.8501701 69.0000000 Mu Ko Ang Thong: Ko Mae Ko and Ko Wua Talap
+hundred_islands 208 173 28.8461538 47.3607452 -3.04882884 12.0000000 Hundred Islands: Governor Island to Quezon Island
+guadeloupe 208 156 38.4615385 1138.83792 317.426971 70.0000000 Guadeloupe: La Soufrière and the Galion
+dry_tortugas 208 130 38.4615385 9.57837725 -1.23635912 20.0000000 Dry Tortugas: Bush Key and Garden Key
+st_john 208 125 72.1153846 390.820092 -8.30608463 3.00000000 St. John: island and shallow coast

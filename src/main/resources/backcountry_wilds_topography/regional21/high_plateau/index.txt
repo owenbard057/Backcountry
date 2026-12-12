@@ -1,0 +1,11 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+grand_mesa 208 139 57.6923077 501.016357 2894.83496 10.0000000 Grand Mesa: Crag Crest and Island Lake
+flat_tops 208 149 67.3076923 1002.07715 2699.71216 20.0000000 Flat Tops: Trappers Lake and rim
+dolly_sods 208 139 57.6923077 774.075867 521.574036 38.0000000 Dolly Sods: Bear Rocks and upper Red Creek
+boulder_mountain 208 139 57.6923077 1039.18335 2409.61816 20.0000000 Boulder Mountain: Blind Lake and the plateau rim
+hardangervidda 208 143 76.9230769 239.428955 1226.00000 -25.0000000 Hardangervidda: Sandhaug and Nordmannslågen
+vercors 208 151 52.8846154 1250.65997 739.448181 -63.0000000 Vercors: Plateau de Beure to Pré Peyret
+cairngorms 208 139 72.1153846 1015.86525 244.600571 -5.00000000 Cairngorms: Mòine Mhòr and Glen Feshie
+table_mountain 208 149 33.6538462 1049.98639 32.8738403 82.0000000 Table Mountain: Back Table and Woodhead Reservoir
+serra_da_canastra 208 125 72.1153846 676.703979 814.716309 -28.0000000 Serra da Canastra: Chapadão and Casca d'Anta Falls
+kosciuszko 208 125 72.1153846 737.753845 900.093811 73.0000000 Kosciuszko: Long Plain and Coolamine

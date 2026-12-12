@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "flat_complex": {
+      "max_range": 18,
+      "max_variance": 36,
+      "max_slope": 0.65,
+      "max_wet_fraction": 0.08,
+      "max_water_depth": 2,
+      "max_support_gap": 18,
+      "max_samples": 256
+    },
+    "surface_building": {
+      "max_range": 24,
+      "max_variance": 64,
+      "max_slope": 1,
+      "max_wet_fraction": 0.12,
+      "max_water_depth": 2,
+      "max_support_gap": 20,
+      "max_samples": 144
+    },
+    "rugged": {
+      "max_range": 42,
+      "max_variance": 180,
+      "max_slope": 1.6,
+      "max_wet_fraction": 0.3,
+      "max_water_depth": 3,
+      "max_support_gap": 30,
+      "max_samples": 144
+    }
+  },
+  "structure_overrides": {}
+}

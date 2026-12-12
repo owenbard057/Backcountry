@@ -1,0 +1,11 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+massanutten 208 119 100.961538 633.395294 155.833771 52.0000000 Massanutten: Fort Valley and Passage Creek
+new_river_gorge 208 151 52.8846154 570.851807 341.300476 17.0000000 New River Gorge: Grandview bend
+shenandoah 208 162 43.2692308 873.930206 351.979462 38.0000000 Shenandoah: Big Meadows to Rose River
+great_smoky_mountains 208 130 76.9230769 1186.37106 350.071564 5.00000000 Great Smoky Mountains: Cades Cove and Abrams Creek
+red_river_gorge 208 162 43.2692308 221.988937 200.268936 50.0000000 Red River Gorge: Auxier Ridge and its hollows
+rothrock 208 146 48.0769231 474.683472 261.536743 35.0000000 Rothrock: Bear Meadows and its wooded ridges
+hocking_hills 208 149 33.6538462 121.381561 216.887848 -55.0000000 Hocking Hills: Old Man's Cave to Cedar Falls
+cumberland_gap 208 146 48.0769231 496.281921 322.833801 40.0000000 Cumberland Gap: saddle and Pinnacle
+allegany 208 132 52.8846154 311.138367 390.868225 -24.0000000 Allegany: Quaker Lake and Quaker Run
+mount_greylock 208 162 43.2692308 878.491241 183.652802 -22.0000000 Mount Greylock: the Hopper and summit ridge

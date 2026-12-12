@@ -1,0 +1,72 @@
+{
+  "id": "backcountry_wilds:granite_highlands",
+  "name": "Granite Highlands",
+  "status": "playable_alpha",
+  "schema_version": 1,
+  "advanced_terrain": {"recipe": "granite", "enabled": true},
+  "climate": {
+    "temperature": 0.76,
+    "moisture": 0.58
+  },
+  "canopy_density": 0.72,
+  "inspired_by": [
+    "Yosemite National Park",
+    "Kings Canyon National Park",
+    "Sequoia National Park",
+    "Inyo National Forest"
+  ],
+  "identity": "Massive pale-stone wilderness with long forested approaches, glacial valleys, cliffs, domes, waterfalls, and alpine basins.",
+  "terrain_targets": {
+    "roughness": 0.62,
+    "valley_scale": 0.78,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      320,
+      430
+    ],
+    "exceptional_peaks": [
+      430,
+      500
+    ],
+    "absolute_terrain_max": 500
+  },
+  "design_rules": [
+    "scale_before_spectacle",
+    "province_before_biome",
+    "visual_authenticity_over_literal_blocks",
+    "survival_first_world_generation",
+    "natural_transitions"
+  ],
+  "terrain_detail": {
+    "ruggedness": 0.68,
+    "erosion_depth": 48,
+    "gully_depth": 22,
+    "ridge_strength": 0.65,
+    "ridge_sharpness": 3.2,
+    "cliff_strength": 0.65,
+    "talus_strength": 0.65,
+    "warp_strength": 55,
+    "glacial_influence": 0.8,
+    "rock_resistance": 0.8,
+    "runoff": 0.65,
+    "channel_threshold": 30,
+    "deposition": 0.25,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 360,
+        "amplitude": 28
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 95,
+        "amplitude": 7
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 27,
+        "amplitude": 2.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "backcountry_wilds:overworld",
+  "generator": {
+    "type": "backcountry_wilds:granite_highlands",
+    "settings": "minecraft:overworld",
+    "province": "cascade_wilderness",
+    "layout_revision": 4,
+    "environment_revision": 6,
+    "terrain_revision": 5
+  }
+}

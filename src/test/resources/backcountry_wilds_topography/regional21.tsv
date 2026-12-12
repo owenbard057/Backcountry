@@ -1,0 +1,65 @@
+# Backcountry Wilds topography catalog order. Crop centers are WGS 84 decimal degrees.
+# Full crop dimensions in ground kilometres. Long-axis angle is counterclockwise from east.
+province	id	latitude	longitude	lengthKm	widthKm	axisDeg	name	zoom	minimumMeters
+great_northern_forest	porcupine_mountains	46.802	-89.762	8	5	12	Porcupine Mountains: Lake of the Clouds and Big Carp River	11	-
+great_northern_forest	voyageurs	48.455	-92.803	15	9	15	Voyageurs: Kabetogama and Namakan narrows	11	-
+great_northern_forest	boundary_waters	47.918	-91.336	14	8	0	Boundary Waters: Lake Four to Lake Insula	11	-
+great_northern_forest	isle_royale	48.132	-88.526	14	8	32	Isle Royale: Rock Harbor and Tobin Harbor	11	-
+great_northern_forest	quetico	48.308	-91.067	18	10	-15	Quetico: Saganagons Lake and the Falls Chain	11	-
+great_northern_forest	killarney	46.050	-81.367	9	6	24	Killarney: George Lake to The Crack	11	-
+great_northern_forest	georgian_bay_islands	44.888	-79.872	7	5	-10	Georgian Bay Islands: Beausoleil Island north	11	-
+great_northern_forest	algonquin	45.570	-78.718	8	6	85	Algonquin: Canoe Lake to Joe Lake	11	-
+great_northern_forest	linnansaari	62.113	28.518	10	7	128	Linnansaari and the Haukivesi islands	11	-
+great_northern_forest	tiveden	58.720	14.574	7	5	65	Tiveden: Stora Trehörningen and its eastern shore	11	-
+tropical_archipelago	raja_ampat	0.166	130.032	9	6	5	Raja Ampat: Wayag Lagoon and the King's Crown	13	-
+tropical_archipelago	zhangjiajie	29.332	110.443	10	8	25	Zhangjiajie: Yuanjiajie and Golden Whip Stream	11	-
+tropical_archipelago	ha_long_bay_cat_ba	20.765	107.094	13	8	45	Hạ Long Bay–Cát Bà: Lan Hạ Bay	13	-
+tropical_archipelago	napali	22.162	-159.646	9	7	-38	Nāpali Coast: Kalalau Valley	11	-
+tropical_archipelago	el_yunque	18.312	-65.755	8	6	70	El Yunque: upper Río Mameyes and Bisley	11	-
+tropical_archipelago	rock_islands_palau	7.229	134.391	10	8	30	Palau Rock Islands: southern Ngeruktabel	13	-
+tropical_archipelago	mu_ko_ang_thong	9.634	99.681	8	6	69	Mu Ko Ang Thong: Ko Mae Ko and Ko Wua Talap	11	-
+tropical_archipelago	hundred_islands	16.201	120.041	6	5	12	Hundred Islands: Governor Island to Quezon Island	13	-
+tropical_archipelago	guadeloupe	16.040	-61.664	8	6	70	Guadeloupe: La Soufrière and the Galion	11	-
+tropical_archipelago	dry_tortugas	24.628	-82.870	8	5	20	Dry Tortugas: Bush Key and Garden Key	13	-
+tropical_archipelago	st_john	18.331	-64.736	15	9	3	St. John: island and shallow coast	13	-
+meadow_plains	tallgrass_prairie	38.443	-96.557	11	7	65	Tallgrass Prairie: Fox Creek and the Flint Hills	11	-
+meadow_plains	grasslands	49.196	-107.667	15	9	-20	Grasslands: Frenchman River Valley	11	-
+meadow_plains	valentine	42.545	-100.629	12	8	5	Valentine: Dewey Lake and the Sandhills	11	-
+meadow_plains	wind_cave	43.611	-103.428	11	8	-30	Wind Cave: Highland Creek and prairie slopes	11	-
+meadow_plains	pawnee	40.817	-103.985	12	8	20	Pawnee National Grassland: Pawnee Buttes prairie	11	-
+meadow_plains	sheyenne	46.122	-96.977	9	6	-5	Sheyenne: Hankinson Hills	11	-
+meadow_plains	kankakee_sands	41.104	-87.435	8	6	10	Kankakee Sands: Conrad Station Savanna	11	-
+meadow_plains	south_downs	50.884	-0.222	8	5	5	South Downs: Fulking Escarpment and Devil's Dyke	11	-
+meadow_plains	hortobagy	47.520	21.093	12	8	0	Hortobágy: Pentezug steppe	11	-
+meadow_plains	cabaneros	39.327	-4.413	15	9	20	Cabañeros: Raña de Santiago	11	-
+ancient_rainforest	olympic_rialto	47.919	-124.633	9	6	-39	Olympic coast: Rialto Beach and Quillayute River mouth	13	-35
+ancient_rainforest	prairie_creek_redwoods	41.398	-124.055	7	5	34	Prairie Creek Redwoods: Fern Canyon and Gold Bluffs Beach	11	-
+ancient_rainforest	pacific_rim	48.916	-125.330	15	10	40	Pacific Rim: Broken Group Islands	11	-
+ancient_rainforest	gwaii_haanas	52.344	-131.326	15	8	-35	Gwaii Haanas: Burnaby Narrows and Skincuttle Inlet	11	-
+ancient_rainforest	catlins	-46.592	169.435	8	6	-20	Catlins: Tautuku Bay and Estuary	11	-
+ancient_rainforest	paparoa	-42.106	171.352	8	5	18	Paparoa: lower Pororari River and Punakaiki	11	-
+ancient_rainforest	great_otway	-38.700	143.485	9	6	23	Great Otway: Aire Crossing and the upper Aire River	11	-
+ancient_rainforest	savage_river	-41.367	145.365	17	10	48	Savage River: upper forest drainages	11	-
+ancient_rainforest	alerce_costero	-40.176	-73.442	12	8	-28	Alerce Costero: Alerce Milenario hills	11	-
+ancient_rainforest	cape_perpetua	44.286	-124.096	6	5	15	Cape Perpetua: Cape Creek and the headland	11	-
+ancient_rainforest	olympic_hoh	47.865	-123.931	12	8	15	Olympic interior: Hoh River and Taft Creek	11	-
+appalachian_highlands	massanutten	38.864	-78.401	21	12	52	Massanutten: Fort Valley and Passage Creek	11	-
+appalachian_highlands	new_river_gorge	37.837	-81.048	11	8	17	New River Gorge: Grandview bend	11	-
+appalachian_highlands	shenandoah	38.526	-78.420	9	7	38	Shenandoah: Big Meadows to Rose River	11	-
+appalachian_highlands	great_smoky_mountains	35.600	-83.829	16	10	5	Great Smoky Mountains: Cades Cove and Abrams Creek	11	-
+appalachian_highlands	red_river_gorge	37.831	-83.674	9	7	50	Red River Gorge: Auxier Ridge and its hollows	11	-
+appalachian_highlands	rothrock	40.731	-77.767	10	7	35	Rothrock: Bear Meadows and its wooded ridges	11	-
+appalachian_highlands	hocking_hills	39.425	-82.535	7	5	-55	Hocking Hills: Old Man's Cave to Cedar Falls	11	-
+appalachian_highlands	cumberland_gap	36.607	-83.671	10	7	40	Cumberland Gap: saddle and Pinnacle	11	-
+appalachian_highlands	allegany	42.045	-78.863	11	7	-24	Allegany: Quaker Lake and Quaker Run	11	-
+appalachian_highlands	mount_greylock	42.652	-73.167	9	7	-22	Mount Greylock: the Hopper and summit ridge	11	-
+high_plateau	grand_mesa	39.048	-107.980	12	8	10	Grand Mesa: Crag Crest and Island Lake	11	-
+high_plateau	flat_tops	39.983	-107.226	14	10	20	Flat Tops: Trappers Lake and rim	11	-
+high_plateau	dolly_sods	39.046	-79.333	12	8	38	Dolly Sods: Bear Rocks and upper Red Creek	11	-
+high_plateau	boulder_mountain	38.167	-111.464	12	8	20	Boulder Mountain: Blind Lake and the plateau rim	11	-
+high_plateau	hardangervidda	60.195	7.444	16	11	-25	Hardangervidda: Sandhaug and Nordmannslågen	11	-
+high_plateau	vercors	44.850	5.469	11	8	-63	Vercors: Plateau de Beure to Pré Peyret	11	-
+high_plateau	cairngorms	57.035	-3.858	15	10	-5	Cairngorms: Mòine Mhòr and Glen Feshie	11	-
+high_plateau	table_mountain	-33.992	18.403	7	5	82	Table Mountain: Back Table and Woodhead Reservoir	11	-
+high_plateau	serra_da_canastra	-20.281	-46.542	15	9	-28	Serra da Canastra: Chapadão and Casca d'Anta Falls	11	-
+high_plateau	kosciuszko	-35.611	148.673	15	9	73	Kosciuszko: Long Plain and Coolamine	11	-

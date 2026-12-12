@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:desert_scrub",
+    "backcountry_wilds:canyon_floor",
+    "backcountry_wilds:plateau_woodland",
+    "backcountry_wilds:red_badlands",
+    "backcountry_wilds:red_river"
+  ]
+}

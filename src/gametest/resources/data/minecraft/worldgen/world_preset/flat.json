@@ -1,0 +1,490 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "minecraft:plains",
+          "features": false,
+          "lakes": false,
+          "layers": [
+            {
+              "block": "minecraft:bedrock",
+              "height": 1
+            },
+            {
+              "block": "minecraft:dirt",
+              "height": 2
+            },
+            {
+              "block": "minecraft:grass_block",
+              "height": 1
+            }
+          ],
+          "structure_overrides": []
+        }
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    },
+    "backcountry_wilds_test:tall_range": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide",
+        "layout_revision": 8,
+        "environment_revision": 12,
+        "terrain_revision": 13
+      }
+    },
+    "backcountry_wilds_test:highlands": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld"
+      }
+    },
+    "backcountry_wilds:test_mixed": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "all"
+      }
+    },
+    "backcountry_wilds:test_red": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "red_canyon_country"
+      }
+    },
+    "backcountry_wilds:test_red_reverse": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "red_canyon_country"
+      }
+    },
+    "backcountry_wilds:test_northern": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "great_northern_forest"
+      }
+    },
+    "backcountry_wilds:test_three": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "all",
+        "province_set": [
+          "granite_highlands",
+          "red_canyon_country",
+          "great_northern_forest"
+        ]
+      }
+    },
+    "backcountry_wilds:test_divide": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide"
+      }
+    },
+    "backcountry_wilds:test_four": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "all",
+        "province_set": [
+          "granite_highlands",
+          "red_canyon_country",
+          "great_northern_forest",
+          "northern_divide"
+        ],
+        "layout_revision": 1,
+        "environment_revision": 1
+      }
+    },
+    "backcountry_wilds:water_granite": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "environment_revision": 1,
+        "layout_revision": 1,
+        "settings": "minecraft:overworld",
+        "province": "granite_highlands"
+      }
+    },
+    "backcountry_wilds:water_northern": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "environment_revision": 1,
+        "layout_revision": 1,
+        "settings": "minecraft:overworld",
+        "province": "great_northern_forest"
+      }
+    },
+    "backcountry_wilds:water_red": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "environment_revision": 1,
+        "layout_revision": 1,
+        "settings": "minecraft:overworld",
+        "province": "red_canyon_country"
+      }
+    },
+    "backcountry_wilds:terrain_all": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "all",
+        "layout_revision": 2,
+        "environment_revision": 1,
+        "terrain_revision": 1,
+        "province_set": [
+          "granite_highlands",
+          "red_canyon_country",
+          "great_northern_forest",
+          "northern_divide"
+        ]
+      }
+    },
+    "backcountry_wilds:terrain_granite": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "granite_highlands",
+        "layout_revision": 2,
+        "environment_revision": 1,
+        "terrain_revision": 1
+      }
+    },
+    "backcountry_wilds:terrain_red": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "red_canyon_country",
+        "layout_revision": 2,
+        "environment_revision": 1,
+        "terrain_revision": 1
+      }
+    },
+    "backcountry_wilds:terrain_northern": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "great_northern_forest",
+        "layout_revision": 2,
+        "environment_revision": 1,
+        "terrain_revision": 1
+      }
+    },
+    "backcountry_wilds:terrain_divide": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide",
+        "layout_revision": 2,
+        "environment_revision": 1,
+        "terrain_revision": 1
+      }
+    },
+    "backcountry_wilds:test_tropical": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "tropical_archipelago",
+        "province_set": [
+          "tropical_archipelago"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 1
+      }
+    },
+    "backcountry_wilds:test_tropical_reverse": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "tropical_archipelago",
+        "province_set": [
+          "tropical_archipelago"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 1
+      }
+    },
+    "backcountry_wilds:advanced_divide": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide",
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 2
+      }
+    },
+    "backcountry_wilds:advanced_red": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "red_canyon_country",
+        "province_set": [
+          "red_canyon_country"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 2
+      }
+    },
+    "backcountry_wilds:advanced_granite": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "granite_highlands",
+        "province_set": [
+          "granite_highlands"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 2
+      }
+    },
+    "backcountry_wilds:advanced_northern": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "great_northern_forest",
+        "province_set": [
+          "great_northern_forest"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 2
+      }
+    },
+    "backcountry_wilds:advanced_tropical": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "tropical_archipelago",
+        "province_set": [
+          "tropical_archipelago"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 2,
+        "terrain_revision": 2
+      }
+    },
+    "backcountry_wilds:restored_northern": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "great_northern_forest",
+        "province_set": [
+          "great_northern_forest"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 4,
+        "terrain_revision": 3
+      }
+    },
+    "backcountry_wilds:restored_divide": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide",
+        "province_set": [
+          "northern_divide"
+        ],
+        "layout_revision": 2,
+        "environment_revision": 4,
+        "terrain_revision": 3
+      }
+    },
+    "backcountry_wilds:new_meadow_plains": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "meadow_plains",
+        "province_set": [
+          "meadow_plains"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 5,
+        "terrain_revision": 4
+      }
+    },
+    "backcountry_wilds:new_northern_divide": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide",
+        "province_set": [
+          "northern_divide"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 5,
+        "terrain_revision": 4
+      }
+    },
+    "backcountry_wilds:new_great_northern_forest": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "great_northern_forest",
+        "province_set": [
+          "great_northern_forest"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 5,
+        "terrain_revision": 4
+      }
+    },
+    "backcountry_wilds:fixes_mixed": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "all",
+        "province_set": [
+          "northern_divide",
+          "tropical_archipelago"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 6,
+        "terrain_revision": 5
+      }
+    },
+    "backcountry_wilds:fixes_divide": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "northern_divide",
+        "province_set": [
+          "northern_divide"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 6,
+        "terrain_revision": 5
+      }
+    },
+    "backcountry_wilds:fixes_granite": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "granite_highlands",
+        "province_set": [
+          "granite_highlands"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 6,
+        "terrain_revision": 5
+      }
+    },
+    "backcountry_wilds:cascade_test": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "cascade_wilderness",
+        "layout_revision": 4,
+        "environment_revision": 6,
+        "terrain_revision": 5
+      }
+    },
+    "backcountry_wilds:cascade_lush_test": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "cascade_wilderness",
+        "layout_revision": 4,
+        "environment_revision": 7,
+        "terrain_revision": 5
+      }
+    },
+    "backcountry_wilds:transition_test": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "all",
+        "layout_revision": 5,
+        "environment_revision": 7,
+        "terrain_revision": 5,
+        "province_set": [
+          "granite_highlands",
+          "red_canyon_country",
+          "great_northern_forest",
+          "northern_divide",
+          "tropical_archipelago",
+          "meadow_plains",
+          "cascade_wilderness"
+        ]
+      }
+    },
+    "backcountry_wilds:ancient_test": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "ancient_rainforest",
+        "layout_revision": 6,
+        "environment_revision": 8,
+        "terrain_revision": 5
+      }
+    }
+  }
+}

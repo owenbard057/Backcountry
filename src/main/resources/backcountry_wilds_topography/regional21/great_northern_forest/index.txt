@@ -1,0 +1,11 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+porcupine_mountains 208 130 38.4615385 377.560837 183.022171 12.0000000 Porcupine Mountains: Lake of the Clouds and Big Carp River
+voyageurs 208 125 72.1153846 90.8102417 337.604065 15.0000000 Voyageurs: Kabetogama and Namakan narrows
+boundary_waters 208 119 67.3076923 84.5843811 435.244293 0.00000000 Boundary Waters: Lake Four to Lake Insula
+isle_royale 208 119 67.3076923 163.336761 181.823334 32.0000000 Isle Royale: Rock Harbor and Tobin Harbor
+quetico 208 116 86.5384615 103.887909 395.772034 -15.0000000 Quetico: Saganagons Lake and the Falls Chain
+killarney 208 139 43.2692308 294.275055 185.370087 24.0000000 Killarney: George Lake to The Crack
+georgian_bay_islands 208 149 33.6538462 37.2949982 174.408203 -10.0000000 Georgian Bay Islands: Beausoleil Island north
+algonquin 208 156 38.4615385 120.944519 415.579041 85.0000000 Algonquin: Canoe Lake to Joe Lake
+linnansaari 208 146 48.0769231 54.9186096 73.8200989 128.000000 Linnansaari and the Haukivesi islands
+tiveden 208 149 33.6538462 95.9340286 125.941216 65.0000000 Tiveden: Stora Trehörningen and its eastern shore

@@ -1,0 +1,77 @@
+{
+  "id": "backcountry_wilds:cascade_wilderness",
+  "name": "Cascade Wilderness",
+  "status": "playable_alpha",
+  "schema_version": 1,
+  "advanced_terrain": {
+    "recipe": "cascade",
+    "enabled": true,
+    "valley_width": 280,
+    "mountain_mass_strength": 260,
+    "ridge_strength": 165,
+    "ridge_sharpness": 5.2,
+    "ridge_scale": 880
+  },
+  "climate": {
+    "temperature": 0.56,
+    "moisture": 0.95
+  },
+  "canopy_density": 0.94,
+  "inspired_by": [
+    "North Cascades"
+  ],
+  "identity": "Monumental broad mountain clusters, branching lush valleys, snowy crowns, wet conifer forest and glacial lakes.",
+  "terrain_targets": {
+    "roughness": 0.78,
+    "valley_scale": 0.85,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      350,
+      460
+    ],
+    "exceptional_peaks": [
+      460,
+      495
+    ],
+    "absolute_terrain_max": 500
+  },
+  "design_rules": [
+    "scale_before_spectacle",
+    "province_before_biome",
+    "visual_authenticity_over_literal_blocks",
+    "survival_first_world_generation",
+    "natural_transitions"
+  ],
+  "terrain_detail": {
+    "ruggedness": 0.75,
+    "erosion_depth": 52,
+    "gully_depth": 24,
+    "ridge_strength": 0.65,
+    "ridge_sharpness": 3.2,
+    "cliff_strength": 0.65,
+    "talus_strength": 0.65,
+    "warp_strength": 55,
+    "glacial_influence": 0.88,
+    "rock_resistance": 0.76,
+    "runoff": 0.95,
+    "channel_threshold": 24,
+    "deposition": 0.4,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 360,
+        "amplitude": 28
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 95,
+        "amplitude": 7
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 27,
+        "amplitude": 2.5
+      }
+    ]
+  }
+}

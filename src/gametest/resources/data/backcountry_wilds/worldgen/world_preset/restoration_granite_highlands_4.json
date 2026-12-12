@@ -1,0 +1,39 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "backcountry_wilds:overworld",
+      "generator": {
+        "type": "backcountry_wilds:granite_highlands",
+        "settings": "minecraft:overworld",
+        "province": "granite_highlands",
+        "province_set": [
+          "granite_highlands"
+        ],
+        "layout_revision": 3,
+        "environment_revision": 5,
+        "terrain_revision": 4
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    }
+  }
+}

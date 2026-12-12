@@ -1,0 +1,11 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+tallgrass_prairie 208 132 52.8846154 98.9842834 355.621399 65.0000000 Tallgrass Prairie: Fox Creek and the Flint Hills
+grasslands 208 125 72.1153846 144.465698 772.035583 -20.0000000 Grasslands: Frenchman River Valley
+valentine 208 139 57.6923077 75.3792114 881.948425 5.00000000 Valentine: Dewey Lake and the Sandhills
+wind_cave 208 151 52.8846154 409.721558 1108.49487 -30.0000000 Wind Cave: Highland Creek and prairie slopes
+pawnee 208 139 57.6923077 219.800293 1463.63074 20.0000000 Pawnee National Grassland: Pawnee Buttes prairie
+sheyenne 208 139 43.2692308 44.2496033 302.908600 -5.00000000 Sheyenne: Hankinson Hills
+kankakee_sands 208 156 38.4615385 17.9336395 197.780655 10.0000000 Kankakee Sands: Conrad Station Savanna
+south_downs 208 130 38.4615385 203.477878 4.64468050 5.00000000 South Downs: Fulking Escarpment and Devil's Dyke
+hortobagy 208 139 57.6923077 10.3328171 78.6116638 0.00000000 Hortobágy: Pentezug steppe
+cabaneros 208 125 72.1153846 424.386230 616.883057 20.0000000 Cabañeros: Raña de Santiago

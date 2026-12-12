@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:restoration_great_northern_forest_1",
+    "backcountry_wilds:restoration_great_northern_forest_2",
+    "backcountry_wilds:restoration_great_northern_forest_3",
+    "backcountry_wilds:restoration_northern_divide_1",
+    "backcountry_wilds:restoration_northern_divide_2",
+    "backcountry_wilds:restoration_northern_divide_3",
+    "backcountry_wilds:restoration_granite_highlands_1",
+    "backcountry_wilds:restoration_granite_highlands_2",
+    "backcountry_wilds:restoration_granite_highlands_3",
+    "backcountry_wilds:restoration_red_canyon_country_1",
+    "backcountry_wilds:restoration_red_canyon_country_2",
+    "backcountry_wilds:restoration_red_canyon_country_3",
+    "backcountry_wilds:restoration_tropical_archipelago_1",
+    "backcountry_wilds:restoration_tropical_archipelago_2",
+    "backcountry_wilds:restoration_tropical_archipelago_3",
+    "backcountry_wilds:restoration_all_3",
+    "backcountry_wilds:cascade_test",
+    "backcountry_wilds:cascade_lush_test",
+    "backcountry_wilds:ancient_test"
+  ]
+}

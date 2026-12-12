@@ -1,0 +1,37 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+wind_river 208 114 149.0 1189 2975 -57.4 Wind River Range, Wyoming
+tetons 208 123 105.8 1932 2218 79.8 Teton Range, Wyoming
+bighorns 208 136 110.6 1160 2846 -54.5 Bighorn Mountains (Cloud Peak), Wyoming
+north_cascades 208 152 125.0 1969 531 30.5 North Cascades (Picket Range, Challenger, Fury), Washington
+glacier_peak 208 168 101.0 2202 1002 -15.3 Glacier Peak Wilderness, Washington
+sierra_whitney 208 108 139.4 2055 2338 -46.0 Sierra Nevada crest (Mount Whitney), California
+denali 208 117 187.5 4288 1838 31.2 Alaska Range (Denali), Alaska
+annapurna 208 107 168.3 4350 3576 -16.6 Annapurna Himal, Nepal
+bernese_oberland 208 118 144.2 2675 1399 32.7 Bernese Oberland (Jungfrau, Aletsch), Switzerland
+pennine_alps 208 115 139.4 2519 1983 -17.6 Pennine Alps (Matterhorn, Monte Rosa), Switzerland
+mont_blanc 208 123 105.8 3160 1617 36.9 Mont Blanc massif, France and Italy
+fitz_roy 208 156 96.2 2309 556 75.4 Fitz Roy and Cerro Torre, Patagonia
+torres_del_paine 208 150 86.5 2998 90 14.4 Torres del Paine, Patagonia
+karakoram 208 119 168.3 3601 4319 -41.4 Baltoro Karakoram (K2), Pakistan
+everest 208 132 144.2 3811 4907 -45.4 Khumbu Himal (Everest), Nepal
+canadian_rockies 208 126 134.6 1865 1596 58.9 Canadian Rockies (Lake Louise), Alberta
+glacier_np 208 131 129.8 1790 1201 -88.1 Lewis Range (Glacier National Park), Montana
+san_juans 208 133 120.2 1472 2780 -44.2 San Juan Mountains (Sneffels), Colorado
+yosemite 208 136 110.6 1955 1508 -60.5 Yosemite Valley and Half Dome, California
+kings_canyon 208 133 120.2 2143 1548 75.8 Kings Canyon and Monarch Divide, California
+sequoia 208 136 110.6 2311 1798 84.2 Sequoia: Great Western Divide and Kaweah Peaks, California
+ruth_gorge 208 135 96.2 2029 1059 55.9 Ruth Gorge and the Moose's Tooth, Alaska
+hunter_foraker 208 125 120.2 3445 1835 -1.2 Mount Hunter and Mount Foraker, Alaska
+hayes_range 208 126 134.6 2660 1481 -26.1 Hayes Range, eastern Alaska Range
+revelation 208 146 96.2 2123 788 -72.0 Revelation Mountains, Alaska
+kichatna 208 147 81.7 1544 1055 0.8 Kichatna Spires (Cathedral Spires), Alaska
+arrigetch 208 147 81.7 1493 568 -44.7 Arrigetch Peaks, Brooks Range, Alaska
+chugach 208 126 134.6 2447 1506 53.2 Chugach Mountains (Marcus Baker), Alaska
+wrangell_st_elias 208 120 192.3 4445 1445 79.8 Saint Elias Mountains (Mount Saint Elias, Mount Logan), Alaska and Yukon
+sawtooths 208 132 105.8 1260 1979 -75.6 Sawtooth Range, Idaho
+eagle_cap 208 132 105.8 1134 1832 -25.7 Eagle Cap Wilderness (Wallowa Mountains), Oregon
+san_valentin 208 141 120.2 3357 650 -46.5 Cerro San Valentin and the Northern Patagonian Ice Field, Chile
+cordillera_darwin 208 126 134.6 2538 19 -33.5 Cordillera Darwin, Tierra del Fuego
+san_lorenzo 208 146 96.2 2560 1050 -49.3 Cerro San Lorenzo, Patagonia
+cerro_castillo 208 147 81.7 2095 476 -3.2 Cerro Castillo, Chile
+tronador 208 159 81.7 2602 820 -18.0 Monte Tronador, Argentina and Chile

@@ -1,0 +1,12 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+olympic_rialto 208 139 43.2692308 161.334000 -35.0000000 -39.0000000 Olympic coast: Rialto Beach and Quillayute River mouth
+prairie_creek_redwoods 208 149 33.6538462 440.459707 -28.4129238 34.0000000 Prairie Creek Redwoods: Fern Canyon and Gold Bluffs Beach
+pacific_rim 208 139 72.1153846 178.895586 -2.45178437 40.0000000 Pacific Rim: Broken Group Islands
+gwaii_haanas 208 111 72.1153846 604.433409 -0.490415931 -35.0000000 Gwaii Haanas: Burnaby Narrows and Skincuttle Inlet
+catlins 208 156 38.4615385 268.875974 -4.09740925 -20.0000000 Catlins: Tautuku Bay and Estuary
+paparoa 208 130 38.4615385 460.000233 -3.41942286 18.0000000 Paparoa: lower Pororari River and Punakaiki
+great_otway 208 139 43.2692308 368.492027 87.7536697 23.0000000 Great Otway: Aire Crossing and the upper Aire River
+savage_river 208 122 81.7307692 475.753632 261.148102 48.0000000 Savage River: upper forest drainages
+alerce_costero 208 139 57.6923077 745.701202 299.072968 -28.0000000 Alerce Costero: Alerce Milenario hills
+cape_perpetua 208 173 28.8461538 588.808792 -34.8618927 15.0000000 Cape Perpetua: Cape Creek and the headland
+olympic_hoh 208 139 57.6923077 1265.14754 138.671921 15.0000000 Olympic interior: Hoh River and Taft Creek

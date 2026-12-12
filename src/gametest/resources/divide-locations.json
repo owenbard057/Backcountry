@@ -1,0 +1,427 @@
+[
+  {
+    "seed": 8675309,
+    "sites": [
+      {
+        "name": "divide-valley-forest",
+        "x": -60908,
+        "z": -45799,
+        "angle": 0.0,
+        "aimY": 204,
+        "cameraX": -60924,
+        "cameraZ": -45804,
+        "cameraY": 206
+      },
+      {
+        "name": "divide-glacial-valley",
+        "x": -60908,
+        "z": -44647,
+        "angle": 0.0,
+        "aimY": 131,
+        "cameraX": -61108,
+        "cameraZ": -44713,
+        "cameraY": 191
+      },
+      {
+        "name": "divide-pass",
+        "x": -59756,
+        "z": -45799,
+        "angle": 0.0,
+        "aimY": 316,
+        "cameraX": -59956,
+        "cameraZ": -45865,
+        "cameraY": 376
+      },
+      {
+        "name": "divide-snowfields",
+        "x": -59500,
+        "z": -45415,
+        "angle": 0.0,
+        "aimY": 381,
+        "cameraX": -59700,
+        "cameraZ": -45481,
+        "cameraY": 441
+      },
+      {
+        "name": "divide-jagged-peaks",
+        "x": -55096,
+        "z": -16622,
+        "angle": 0.0,
+        "aimY": 505,
+        "cameraX": -54776,
+        "cameraZ": -16622,
+        "cameraY": 400
+      },
+      {
+        "name": "divide-steep-faces",
+        "x": -55096,
+        "z": -15822,
+        "angle": 0.0,
+        "aimY": 347,
+        "cameraX": -55296,
+        "cameraZ": -15888,
+        "cameraY": 407
+      },
+      {
+        "name": "divide-alpine-meadow",
+        "x": -52920,
+        "z": -19534,
+        "angle": 0.0,
+        "aimY": 330,
+        "cameraX": -52975,
+        "cameraZ": -19552,
+        "cameraY": 386
+      },
+      {
+        "name": "divide-cirque-tarn",
+        "x": -55600,
+        "z": -17200,
+        "angle": 0.0,
+        "aimY": 293,
+        "cameraX": -55730,
+        "cameraZ": -17243,
+        "cameraY": 369
+      },
+      {
+        "name": "divide-major-lake",
+        "x": -56414,
+        "z": -17538,
+        "angle": 0.0,
+        "aimY": 216,
+        "cameraX": -56604,
+        "cameraZ": -17601,
+        "cameraY": 276
+      },
+      {
+        "name": "divide-lake-chain",
+        "x": -55674,
+        "z": -17169,
+        "angle": 0.0,
+        "aimY": 292,
+        "cameraX": -55864,
+        "cameraZ": -17232,
+        "cameraY": 353
+      },
+      {
+        "name": "divide-transition-red_canyon_country",
+        "x": -72000,
+        "z": -58688,
+        "angle": 0.0,
+        "aimY": 221,
+        "cameraX": -72200,
+        "cameraZ": -58754,
+        "cameraY": 281
+      },
+      {
+        "name": "divide-transition-granite_highlands",
+        "x": -72000,
+        "z": -43328,
+        "angle": 0.0,
+        "aimY": 222,
+        "cameraX": -72200,
+        "cameraZ": -43394,
+        "cameraY": 282
+      },
+      {
+        "name": "divide-transition-great_northern_forest",
+        "x": -66368,
+        "z": 24256,
+        "angle": 0.0,
+        "aimY": 133,
+        "cameraX": -66384,
+        "cameraZ": 24251,
+        "cameraY": 134
+      },
+      {
+        "name": "red-terracotta-cliff",
+        "x": -56595,
+        "z": -34287,
+        "angle": 0.0,
+        "aimY": 198,
+        "cameraX": -56795,
+        "cameraZ": -34353,
+        "cameraY": 269
+      },
+      {
+        "name": "red-major-river",
+        "x": -54867,
+        "z": -27119,
+        "angle": 0.0,
+        "aimY": 79,
+        "cameraX": -55067,
+        "cameraZ": -27185,
+        "cameraY": 151
+      }
+    ]
+  },
+  {
+    "seed": -271828,
+    "sites": [
+      {
+        "name": "divide-steep-faces",
+        "x": -61450,
+        "z": -38917,
+        "angle": 0.0,
+        "aimY": 378,
+        "cameraX": -61650,
+        "cameraZ": -38983,
+        "cameraY": 438
+      },
+      {
+        "name": "divide-jagged-peaks",
+        "x": -61354,
+        "z": -38773,
+        "angle": 0.0,
+        "aimY": 491,
+        "cameraX": -61034,
+        "cameraZ": -38773,
+        "cameraY": 386
+      },
+      {
+        "name": "divide-pass",
+        "x": -61450,
+        "z": -38661,
+        "angle": 0.0,
+        "aimY": 350,
+        "cameraX": -61650,
+        "cameraZ": -38727,
+        "cameraY": 473
+      },
+      {
+        "name": "divide-valley-forest",
+        "x": -60938,
+        "z": -43781,
+        "angle": 0.0,
+        "aimY": 167,
+        "cameraX": -60954,
+        "cameraZ": -43786,
+        "cameraY": 168
+      },
+      {
+        "name": "divide-glacial-valley",
+        "x": -60810,
+        "z": -42501,
+        "angle": 0.0,
+        "aimY": 139,
+        "cameraX": -61010,
+        "cameraZ": -42567,
+        "cameraY": 258
+      },
+      {
+        "name": "divide-snowfields",
+        "x": -60554,
+        "z": -39685,
+        "angle": 0.0,
+        "aimY": 380,
+        "cameraX": -60754,
+        "cameraZ": -39751,
+        "cameraY": 440
+      },
+      {
+        "name": "divide-alpine-meadow",
+        "x": -58890,
+        "z": -41349,
+        "angle": 0.0,
+        "aimY": 373,
+        "cameraX": -58945,
+        "cameraZ": -41367,
+        "cameraY": 389
+      },
+      {
+        "name": "divide-cirque-tarn",
+        "x": -64500,
+        "z": 55600,
+        "angle": 0.0,
+        "aimY": 280,
+        "cameraX": -64630,
+        "cameraZ": 55557,
+        "cameraY": 341
+      },
+      {
+        "name": "divide-major-lake",
+        "x": -63868,
+        "z": 55069,
+        "angle": 0.0,
+        "aimY": 243,
+        "cameraX": -64058,
+        "cameraZ": 55006,
+        "cameraY": 345
+      },
+      {
+        "name": "divide-lake-chain",
+        "x": -64500,
+        "z": 55520,
+        "angle": 0.0,
+        "aimY": 279,
+        "cameraX": -64690,
+        "cameraZ": 55457,
+        "cameraY": 365
+      },
+      {
+        "name": "divide-transition-red_canyon_country",
+        "x": -72000,
+        "z": -58688,
+        "angle": 0.0,
+        "aimY": 151,
+        "cameraX": -72200,
+        "cameraZ": -58754,
+        "cameraY": 216
+      },
+      {
+        "name": "divide-transition-great_northern_forest",
+        "x": -72000,
+        "z": -57664,
+        "angle": 0.0,
+        "aimY": 146,
+        "cameraX": -72016,
+        "cameraZ": -57669,
+        "cameraY": 146
+      },
+      {
+        "name": "divide-transition-granite_highlands",
+        "x": -72000,
+        "z": -39232,
+        "angle": 0.0,
+        "aimY": 220,
+        "cameraX": -72200,
+        "cameraZ": -39298,
+        "cameraY": 318
+      }
+    ]
+  },
+  {
+    "seed": 314159265,
+    "sites": [
+      {
+        "name": "divide-valley-forest",
+        "x": -57448,
+        "z": -51772,
+        "angle": 0.0,
+        "aimY": 199,
+        "cameraX": -57464,
+        "cameraZ": -51777,
+        "cameraY": 199
+      },
+      {
+        "name": "divide-steep-faces",
+        "x": -56552,
+        "z": -51772,
+        "angle": 0.0,
+        "aimY": 341,
+        "cameraX": -56752,
+        "cameraZ": -51838,
+        "cameraY": 401
+      },
+      {
+        "name": "divide-jagged-peaks",
+        "x": -56296,
+        "z": -51660,
+        "angle": 0.0,
+        "aimY": 459,
+        "cameraX": -56019,
+        "cameraZ": -51501,
+        "cameraY": 354
+      },
+      {
+        "name": "divide-pass",
+        "x": -56296,
+        "z": -51388,
+        "angle": 0.0,
+        "aimY": 336,
+        "cameraX": -56496,
+        "cameraZ": -51454,
+        "cameraY": 396
+      },
+      {
+        "name": "divide-snowfields",
+        "x": -55144,
+        "z": -49596,
+        "angle": 0.0,
+        "aimY": 430,
+        "cameraX": -55344,
+        "cameraZ": -49662,
+        "cameraY": 490
+      },
+      {
+        "name": "divide-glacial-valley",
+        "x": -54632,
+        "z": -51900,
+        "angle": 0.0,
+        "aimY": 149,
+        "cameraX": -54832,
+        "cameraZ": -51966,
+        "cameraY": 319
+      },
+      {
+        "name": "divide-alpine-meadow",
+        "x": -58489,
+        "z": -25840,
+        "angle": 0.0,
+        "aimY": 368,
+        "cameraX": -58544,
+        "cameraZ": -25858,
+        "cameraY": 381
+      },
+      {
+        "name": "divide-cirque-tarn",
+        "x": -30900,
+        "z": -16700,
+        "angle": 0.0,
+        "aimY": 273,
+        "cameraX": -31030,
+        "cameraZ": -16743,
+        "cameraY": 365
+      },
+      {
+        "name": "divide-major-lake",
+        "x": -30268,
+        "z": -16073,
+        "angle": 0.0,
+        "aimY": 241,
+        "cameraX": -30458,
+        "cameraZ": -16136,
+        "cameraY": 339
+      },
+      {
+        "name": "divide-lake-chain",
+        "x": -30843,
+        "z": -16757,
+        "angle": 0.0,
+        "aimY": 272,
+        "cameraX": -31033,
+        "cameraZ": -16820,
+        "cameraY": 350
+      },
+      {
+        "name": "divide-transition-red_canyon_country",
+        "x": -72000,
+        "z": -64832,
+        "angle": 0.0,
+        "aimY": 154,
+        "cameraX": -72200,
+        "cameraZ": -64898,
+        "cameraY": 214
+      },
+      {
+        "name": "divide-transition-great_northern_forest",
+        "x": -72000,
+        "z": -57664,
+        "angle": 0.0,
+        "aimY": 138,
+        "cameraX": -72016,
+        "cameraZ": -57669,
+        "cameraY": 139
+      },
+      {
+        "name": "divide-transition-granite_highlands",
+        "x": -72000,
+        "z": 26304,
+        "angle": 0.0,
+        "aimY": 197,
+        "cameraX": -72200,
+        "cameraZ": 26238,
+        "cameraY": 257
+      }
+    ]
+  }
+]

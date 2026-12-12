@@ -1,0 +1,353 @@
+[
+  {
+    "seed": 8675309,
+    "sites": [
+      {
+        "name": "granite-mountains",
+        "x": -64000,
+        "z": 27904,
+        "angle": 0.0,
+        "aimY": 419
+      },
+      {
+        "name": "granite-forest",
+        "x": -64000,
+        "z": -47872,
+        "angle": 0.0,
+        "aimY": 95
+      },
+      {
+        "name": "red-desert",
+        "x": -64000,
+        "z": -62208,
+        "angle": 0.0,
+        "aimY": 110
+      },
+      {
+        "name": "red-canyon",
+        "x": -63488,
+        "z": -10240,
+        "angle": 0.0,
+        "aimY": 97
+      },
+      {
+        "name": "red-slot",
+        "x": -61440,
+        "z": -1024,
+        "angle": 0.0,
+        "aimY": 121
+      },
+      {
+        "name": "red-mesa",
+        "x": -65040,
+        "z": -64282,
+        "angle": 2.517871284574263,
+        "aimY": 169
+      },
+      {
+        "name": "red-butte",
+        "x": -64735,
+        "z": -23282,
+        "angle": 1.0677573054264025,
+        "aimY": 223
+      },
+      {
+        "name": "red-plateau",
+        "x": -64000,
+        "z": -59904,
+        "angle": 0.0,
+        "aimY": 186
+      },
+      {
+        "name": "red-river",
+        "x": -64000,
+        "z": -53248,
+        "angle": 0.0,
+        "aimY": 72
+      },
+      {
+        "name": "red-hoodoo",
+        "x": -60160,
+        "z": -38912,
+        "angle": 0.0,
+        "aimY": 168
+      },
+      {
+        "name": "red-arch",
+        "x": -64806,
+        "z": -57849,
+        "angle": 1.102167426362897,
+        "aimY": 141
+      },
+      {
+        "name": "red-woodland",
+        "x": -64000,
+        "z": -55808,
+        "angle": 0.0,
+        "aimY": 203
+      },
+      {
+        "name": "red-zion",
+        "x": -58368,
+        "z": 6912,
+        "angle": 0.0,
+        "aimY": 92
+      },
+      {
+        "name": "red-badlands",
+        "x": -64000,
+        "z": -54528,
+        "angle": 0.0,
+        "aimY": 179
+      },
+      {
+        "name": "transition-to-granite",
+        "x": -64658,
+        "z": -50336,
+        "angle": 0.0,
+        "aimY": 367
+      },
+      {
+        "name": "transition-to-red",
+        "x": -63248,
+        "z": -51639,
+        "angle": 0.0,
+        "aimY": 100
+      }
+    ]
+  },
+  {
+    "seed": -271828,
+    "sites": [
+      {
+        "name": "granite-mountains",
+        "x": -63744,
+        "z": 13312,
+        "angle": 0.0,
+        "aimY": 387
+      },
+      {
+        "name": "granite-forest",
+        "x": -64000,
+        "z": 4096,
+        "angle": 0.0,
+        "aimY": 119
+      },
+      {
+        "name": "red-desert",
+        "x": -64000,
+        "z": -64000,
+        "angle": 0.0,
+        "aimY": 90
+      },
+      {
+        "name": "red-canyon",
+        "x": -63232,
+        "z": -31488,
+        "angle": 0.0,
+        "aimY": 77
+      },
+      {
+        "name": "red-slot",
+        "x": -61184,
+        "z": -43776,
+        "angle": 0.0,
+        "aimY": 104
+      },
+      {
+        "name": "red-mesa",
+        "x": -65086,
+        "z": -45544,
+        "angle": 1.227096442538677,
+        "aimY": 105
+      },
+      {
+        "name": "red-butte",
+        "x": -65138,
+        "z": -50383,
+        "angle": 2.219711760550093,
+        "aimY": 204
+      },
+      {
+        "name": "red-plateau",
+        "x": -64000,
+        "z": -57600,
+        "angle": 0.0,
+        "aimY": 193
+      },
+      {
+        "name": "red-river",
+        "x": -64000,
+        "z": -50176,
+        "angle": 0.0,
+        "aimY": 73
+      },
+      {
+        "name": "red-hoodoo",
+        "x": -62976,
+        "z": -19968,
+        "angle": 0.0,
+        "aimY": 79
+      },
+      {
+        "name": "red-arch",
+        "x": -62491,
+        "z": -41682,
+        "angle": 0.17882011811670123,
+        "aimY": 257
+      },
+      {
+        "name": "red-woodland",
+        "x": -64000,
+        "z": -54784,
+        "angle": 0.0,
+        "aimY": 204
+      },
+      {
+        "name": "red-zion",
+        "x": -48128,
+        "z": -37376,
+        "angle": 0.0,
+        "aimY": 107
+      },
+      {
+        "name": "red-badlands",
+        "x": -64000,
+        "z": -55040,
+        "angle": 0.0,
+        "aimY": 205
+      },
+      {
+        "name": "transition-to-granite",
+        "x": -63500,
+        "z": 3482,
+        "angle": 0.0,
+        "aimY": 162
+      },
+      {
+        "name": "transition-to-red",
+        "x": -64200,
+        "z": 1833,
+        "angle": 0.0,
+        "aimY": 124
+      }
+    ]
+  },
+  {
+    "seed": 314159265,
+    "sites": [
+      {
+        "name": "granite-mountains",
+        "x": -63744,
+        "z": -8192,
+        "angle": 0.0,
+        "aimY": 388
+      },
+      {
+        "name": "granite-forest",
+        "x": -64000,
+        "z": -51712,
+        "angle": 0.0,
+        "aimY": 134
+      },
+      {
+        "name": "red-desert",
+        "x": -64000,
+        "z": -60416,
+        "angle": 0.0,
+        "aimY": 101
+      },
+      {
+        "name": "red-canyon",
+        "x": -63744,
+        "z": -62720,
+        "angle": 0.0,
+        "aimY": 82
+      },
+      {
+        "name": "red-slot",
+        "x": -34816,
+        "z": 57600,
+        "angle": 0.0,
+        "aimY": 156
+      },
+      {
+        "name": "red-mesa",
+        "x": -61019,
+        "z": -58423,
+        "angle": 1.5389080522895557,
+        "aimY": 177
+      },
+      {
+        "name": "red-butte",
+        "x": -60769,
+        "z": -61927,
+        "angle": 2.003273843900269,
+        "aimY": 255
+      },
+      {
+        "name": "red-plateau",
+        "x": -64000,
+        "z": -59136,
+        "angle": 0.0,
+        "aimY": 192
+      },
+      {
+        "name": "red-river",
+        "x": -61184,
+        "z": -57088,
+        "angle": 0.0,
+        "aimY": 95
+      },
+      {
+        "name": "red-hoodoo",
+        "x": -57344,
+        "z": -54016,
+        "angle": 0.0,
+        "aimY": 103
+      },
+      {
+        "name": "red-arch",
+        "x": -41818,
+        "z": 50610,
+        "angle": 3.0675996991617187,
+        "aimY": 168
+      },
+      {
+        "name": "red-woodland",
+        "x": -64000,
+        "z": -63232,
+        "angle": 0.0,
+        "aimY": 189
+      },
+      {
+        "name": "red-zion",
+        "x": -52480,
+        "z": -64000,
+        "angle": 0.0,
+        "aimY": 76
+      },
+      {
+        "name": "red-badlands",
+        "x": -58368,
+        "z": -56064,
+        "angle": 0.0,
+        "aimY": 94
+      },
+      {
+        "name": "transition-to-granite",
+        "x": -64501,
+        "z": -53076,
+        "angle": 0.0,
+        "aimY": 145
+      },
+      {
+        "name": "transition-to-red",
+        "x": -63541,
+        "z": -55859,
+        "angle": 0.0,
+        "aimY": 101
+      }
+    ]
+  }
+]

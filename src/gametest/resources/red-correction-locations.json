@@ -1,0 +1,692 @@
+[
+  {
+    "seed": 8675309,
+    "sites": [
+      {
+        "name": "granite-mountains",
+        "x": -64000,
+        "z": 27904,
+        "aimY": 419,
+        "cameraX": -64145,
+        "cameraZ": 27714,
+        "cameraY": 406
+      },
+      {
+        "name": "granite-forest",
+        "x": -64000,
+        "z": -47872,
+        "aimY": 95,
+        "cameraX": -64145,
+        "cameraZ": -48062,
+        "cameraY": 152
+      },
+      {
+        "name": "red-desert",
+        "x": -64000,
+        "z": -62208,
+        "aimY": 110,
+        "cameraX": -64145,
+        "cameraZ": -62398,
+        "cameraY": 177
+      },
+      {
+        "name": "red-plateau",
+        "x": -64000,
+        "z": -59904,
+        "aimY": 186,
+        "cameraX": -64145,
+        "cameraZ": -60094,
+        "cameraY": 218
+      },
+      {
+        "name": "red-hoodoo",
+        "x": -60160,
+        "z": -38912,
+        "aimY": 158,
+        "cameraX": -60305,
+        "cameraZ": -39102,
+        "cameraY": 145
+      },
+      {
+        "name": "red-hoodoo-near",
+        "x": -60160,
+        "z": -38912,
+        "aimY": 158,
+        "cameraX": -60225,
+        "cameraZ": -38997,
+        "cameraY": 131
+      },
+      {
+        "name": "red-woodland",
+        "x": -64000,
+        "z": -55808,
+        "aimY": 201,
+        "cameraX": -64145,
+        "cameraZ": -55998,
+        "cameraY": 238
+      },
+      {
+        "name": "red-zion",
+        "x": -58368,
+        "z": 6912,
+        "aimY": 91,
+        "cameraX": -58513,
+        "cameraZ": 6722,
+        "cameraY": 121
+      },
+      {
+        "name": "red-badlands",
+        "x": -64000,
+        "z": -54528,
+        "aimY": 102,
+        "cameraX": -64145,
+        "cameraZ": -54718,
+        "cameraY": 236
+      },
+      {
+        "name": "red-slot",
+        "x": -61440,
+        "z": -1024,
+        "aimY": 83,
+        "cameraX": -61585,
+        "cameraZ": -1214,
+        "cameraY": 153
+      },
+      {
+        "name": "red-mesa",
+        "x": -66759,
+        "z": -62505,
+        "aimY": 296,
+        "cameraX": -67138,
+        "cameraZ": -62303,
+        "cameraY": 208
+      },
+      {
+        "name": "red-mesa-near",
+        "x": -66759,
+        "z": -62505,
+        "aimY": 296,
+        "cameraX": -67138,
+        "cameraZ": -62303,
+        "cameraY": 188
+      },
+      {
+        "name": "red-butte",
+        "x": -64735,
+        "z": -23282,
+        "aimY": 221,
+        "cameraX": -64808,
+        "cameraZ": -23242,
+        "cameraY": 139
+      },
+      {
+        "name": "red-butte-near",
+        "x": -64735,
+        "z": -23282,
+        "aimY": 221,
+        "cameraX": -64808,
+        "cameraZ": -23242,
+        "cameraY": 119
+      },
+      {
+        "name": "canyon-floor",
+        "x": -66060,
+        "z": -7500,
+        "aimY": 123,
+        "cameraX": -65856,
+        "cameraZ": -7296,
+        "cameraY": 79
+      },
+      {
+        "name": "canyon-rim",
+        "x": -65856,
+        "z": -7296,
+        "aimY": 74,
+        "cameraX": -66006,
+        "cameraZ": -7536,
+        "cameraY": 169
+      },
+      {
+        "name": "canyon-aerial",
+        "x": -65856,
+        "z": -7296,
+        "aimY": 74,
+        "cameraX": -65976,
+        "cameraZ": -7456,
+        "cameraY": 370
+      },
+      {
+        "name": "canyon-distance",
+        "x": -65856,
+        "z": -7296,
+        "aimY": 74,
+        "cameraX": -66166,
+        "cameraZ": -7626,
+        "cameraY": 202
+      },
+      {
+        "name": "tributary-floor",
+        "x": -66639,
+        "z": -6808,
+        "aimY": 90,
+        "cameraX": -66659,
+        "cameraZ": -6843,
+        "cameraY": 97
+      },
+      {
+        "name": "tributary-rim",
+        "x": -66639,
+        "z": -6808,
+        "aimY": 90,
+        "cameraX": -66789,
+        "cameraZ": -6958,
+        "cameraY": 173
+      },
+      {
+        "name": "ravine",
+        "x": -66735,
+        "z": -7030,
+        "aimY": 101,
+        "cameraX": -66800,
+        "cameraZ": -7115,
+        "cameraY": 202
+      },
+      {
+        "name": "river-floor",
+        "x": -66688,
+        "z": -4800,
+        "aimY": 73,
+        "cameraX": -66696,
+        "cameraZ": -4810,
+        "cameraY": 79
+      },
+      {
+        "name": "transition-0",
+        "x": -65921,
+        "z": -52441,
+        "aimY": 145,
+        "cameraX": -66041,
+        "cameraZ": -52591,
+        "cameraY": 217
+      },
+      {
+        "name": "transition-500",
+        "x": -65553,
+        "z": -52779,
+        "aimY": 153,
+        "cameraX": -65673,
+        "cameraZ": -52929,
+        "cameraY": 207
+      },
+      {
+        "name": "transition-1000",
+        "x": -65185,
+        "z": -53117,
+        "aimY": 91,
+        "cameraX": -65305,
+        "cameraZ": -53267,
+        "cameraY": 162
+      }
+    ]
+  },
+  {
+    "seed": -271828,
+    "sites": [
+      {
+        "name": "granite-mountains",
+        "x": -63744,
+        "z": 13312,
+        "aimY": 387,
+        "cameraX": -63889,
+        "cameraZ": 13122,
+        "cameraY": 170
+      },
+      {
+        "name": "granite-forest",
+        "x": -64000,
+        "z": 4096,
+        "aimY": 119,
+        "cameraX": -64145,
+        "cameraZ": 3906,
+        "cameraY": 176
+      },
+      {
+        "name": "red-desert",
+        "x": -64000,
+        "z": -64000,
+        "aimY": 88,
+        "cameraX": -64145,
+        "cameraZ": -64190,
+        "cameraY": 131
+      },
+      {
+        "name": "red-plateau",
+        "x": -64000,
+        "z": -57600,
+        "aimY": 177,
+        "cameraX": -64145,
+        "cameraZ": -57790,
+        "cameraY": 222
+      },
+      {
+        "name": "red-hoodoo",
+        "x": -62976,
+        "z": -19968,
+        "aimY": 87,
+        "cameraX": -63121,
+        "cameraZ": -20158,
+        "cameraY": 135
+      },
+      {
+        "name": "red-hoodoo-near",
+        "x": -62976,
+        "z": -19968,
+        "aimY": 87,
+        "cameraX": -63041,
+        "cameraZ": -20053,
+        "cameraY": 89
+      },
+      {
+        "name": "red-woodland",
+        "x": -64000,
+        "z": -54784,
+        "aimY": 204,
+        "cameraX": -64145,
+        "cameraZ": -54974,
+        "cameraY": 254
+      },
+      {
+        "name": "red-zion",
+        "x": -48128,
+        "z": -37376,
+        "aimY": 98,
+        "cameraX": -48273,
+        "cameraZ": -37566,
+        "cameraY": 155
+      },
+      {
+        "name": "red-badlands",
+        "x": -64000,
+        "z": -55040,
+        "aimY": 205,
+        "cameraX": -64145,
+        "cameraZ": -55230,
+        "cameraY": 248
+      },
+      {
+        "name": "red-slot",
+        "x": -61184,
+        "z": -43776,
+        "aimY": 76,
+        "cameraX": -61329,
+        "cameraZ": -43966,
+        "cameraY": 139
+      },
+      {
+        "name": "red-mesa",
+        "x": -65118,
+        "z": -40409,
+        "aimY": 160,
+        "cameraX": -65455,
+        "cameraZ": -40099,
+        "cameraY": 111
+      },
+      {
+        "name": "red-mesa-near",
+        "x": -65118,
+        "z": -40409,
+        "aimY": 160,
+        "cameraX": -65455,
+        "cameraZ": -40099,
+        "cameraY": 91
+      },
+      {
+        "name": "red-butte",
+        "x": -65138,
+        "z": -50383,
+        "aimY": 204,
+        "cameraX": -65200,
+        "cameraZ": -50430,
+        "cameraY": 120
+      },
+      {
+        "name": "red-butte-near",
+        "x": -65138,
+        "z": -50383,
+        "aimY": 204,
+        "cameraX": -65200,
+        "cameraZ": -50430,
+        "cameraY": 100
+      },
+      {
+        "name": "canyon-floor",
+        "x": -63051,
+        "z": -29846,
+        "aimY": 94,
+        "cameraX": -62976,
+        "cameraZ": -29568,
+        "cameraY": 81
+      },
+      {
+        "name": "canyon-rim",
+        "x": -62976,
+        "z": -29568,
+        "aimY": 76,
+        "cameraX": -63126,
+        "cameraZ": -29808,
+        "cameraY": 115
+      },
+      {
+        "name": "canyon-aerial",
+        "x": -62976,
+        "z": -29568,
+        "aimY": 76,
+        "cameraX": -63096,
+        "cameraZ": -29728,
+        "cameraY": 367
+      },
+      {
+        "name": "canyon-distance",
+        "x": -62976,
+        "z": -29568,
+        "aimY": 76,
+        "cameraX": -63286,
+        "cameraZ": -29898,
+        "cameraY": 199
+      },
+      {
+        "name": "tributary-floor",
+        "x": -64645,
+        "z": -29278,
+        "aimY": 76,
+        "cameraX": -64665,
+        "cameraZ": -29313,
+        "cameraY": 87
+      },
+      {
+        "name": "tributary-rim",
+        "x": -64645,
+        "z": -29278,
+        "aimY": 76,
+        "cameraX": -64795,
+        "cameraZ": -29428,
+        "cameraY": 171
+      },
+      {
+        "name": "ravine",
+        "x": -64698,
+        "z": -29046,
+        "aimY": 79,
+        "cameraX": -64763,
+        "cameraZ": -29131,
+        "cameraY": 116
+      },
+      {
+        "name": "river-floor",
+        "x": -65792,
+        "z": -29408,
+        "aimY": 73,
+        "cameraX": -65800,
+        "cameraZ": -29418,
+        "cameraY": 79
+      },
+      {
+        "name": "transition-0",
+        "x": -63240,
+        "z": 2891,
+        "aimY": 229,
+        "cameraX": -63360,
+        "cameraZ": 2741,
+        "cameraY": 273
+      },
+      {
+        "name": "transition-500",
+        "x": -63338,
+        "z": 2401,
+        "aimY": 215,
+        "cameraX": -63458,
+        "cameraZ": 2251,
+        "cameraY": 263
+      },
+      {
+        "name": "transition-1000",
+        "x": -63436,
+        "z": 1911,
+        "aimY": 91,
+        "cameraX": -63556,
+        "cameraZ": 1761,
+        "cameraY": 161
+      }
+    ]
+  },
+  {
+    "seed": 314159265,
+    "sites": [
+      {
+        "name": "granite-mountains",
+        "x": -63744,
+        "z": -8192,
+        "aimY": 388,
+        "cameraX": -63889,
+        "cameraZ": -8382,
+        "cameraY": 407
+      },
+      {
+        "name": "granite-forest",
+        "x": -64000,
+        "z": -51712,
+        "aimY": 134,
+        "cameraX": -64145,
+        "cameraZ": -51902,
+        "cameraY": 200
+      },
+      {
+        "name": "red-desert",
+        "x": -64000,
+        "z": -60416,
+        "aimY": 101,
+        "cameraX": -64145,
+        "cameraZ": -60606,
+        "cameraY": 156
+      },
+      {
+        "name": "red-plateau",
+        "x": -64000,
+        "z": -59136,
+        "aimY": 192,
+        "cameraX": -64145,
+        "cameraZ": -59326,
+        "cameraY": 227
+      },
+      {
+        "name": "red-hoodoo",
+        "x": -57344,
+        "z": -54016,
+        "aimY": 98,
+        "cameraX": -57489,
+        "cameraZ": -54206,
+        "cameraY": 139
+      },
+      {
+        "name": "red-hoodoo-near",
+        "x": -57344,
+        "z": -54016,
+        "aimY": 98,
+        "cameraX": -57409,
+        "cameraZ": -54101,
+        "cameraY": 108
+      },
+      {
+        "name": "red-woodland",
+        "x": -64000,
+        "z": -63232,
+        "aimY": 148,
+        "cameraX": -64145,
+        "cameraZ": -63422,
+        "cameraY": 186
+      },
+      {
+        "name": "red-zion",
+        "x": -52480,
+        "z": -64000,
+        "aimY": 76,
+        "cameraX": -52625,
+        "cameraZ": -64190,
+        "cameraY": 194
+      },
+      {
+        "name": "red-badlands",
+        "x": -58368,
+        "z": -56064,
+        "aimY": 94,
+        "cameraX": -58513,
+        "cameraZ": -56254,
+        "cameraY": 145
+      },
+      {
+        "name": "red-slot",
+        "x": -34816,
+        "z": 57600,
+        "aimY": 156,
+        "cameraX": -34961,
+        "cameraZ": 57410,
+        "cameraY": 233
+      },
+      {
+        "name": "red-mesa",
+        "x": -61019,
+        "z": -58423,
+        "aimY": 174,
+        "cameraX": -61295,
+        "cameraZ": -58414,
+        "cameraY": 111
+      },
+      {
+        "name": "red-mesa-near",
+        "x": -61019,
+        "z": -58423,
+        "aimY": 174,
+        "cameraX": -61295,
+        "cameraZ": -58414,
+        "cameraY": 91
+      },
+      {
+        "name": "red-butte",
+        "x": -60769,
+        "z": -61927,
+        "aimY": 256,
+        "cameraX": -60863,
+        "cameraZ": -61970,
+        "cameraY": 145
+      },
+      {
+        "name": "red-butte-near",
+        "x": -60769,
+        "z": -61927,
+        "aimY": 256,
+        "cameraX": -60863,
+        "cameraZ": -61970,
+        "cameraY": 125
+      },
+      {
+        "name": "canyon-floor",
+        "x": -62772,
+        "z": -62732,
+        "aimY": 148,
+        "cameraX": -62976,
+        "cameraZ": -62528,
+        "cameraY": 80
+      },
+      {
+        "name": "canyon-rim",
+        "x": -62976,
+        "z": -62528,
+        "aimY": 75,
+        "cameraX": -63126,
+        "cameraZ": -62768,
+        "cameraY": 115
+      },
+      {
+        "name": "canyon-aerial",
+        "x": -62976,
+        "z": -62528,
+        "aimY": 75,
+        "cameraX": -63096,
+        "cameraZ": -62688,
+        "cameraY": 371
+      },
+      {
+        "name": "canyon-distance",
+        "x": -62976,
+        "z": -62528,
+        "aimY": 75,
+        "cameraX": -63286,
+        "cameraZ": -62858,
+        "cameraY": 147
+      },
+      {
+        "name": "tributary-floor",
+        "x": -64566,
+        "z": -64477,
+        "aimY": 79,
+        "cameraX": -64586,
+        "cameraZ": -64512,
+        "cameraY": 85
+      },
+      {
+        "name": "tributary-rim",
+        "x": -64566,
+        "z": -64477,
+        "aimY": 79,
+        "cameraX": -64716,
+        "cameraZ": -64627,
+        "cameraY": 163
+      },
+      {
+        "name": "ravine",
+        "x": -64385,
+        "z": -64627,
+        "aimY": 78,
+        "cameraX": -64450,
+        "cameraZ": -64712,
+        "cameraY": 115
+      },
+      {
+        "name": "river-floor",
+        "x": -64384,
+        "z": -62272,
+        "aimY": 124,
+        "cameraX": -64392,
+        "cameraZ": -62282,
+        "cameraY": 130
+      },
+      {
+        "name": "transition-0",
+        "x": -64837,
+        "z": -55171,
+        "aimY": 402,
+        "cameraX": -64957,
+        "cameraZ": -55321,
+        "cameraY": 466
+      },
+      {
+        "name": "transition-500",
+        "x": -64341,
+        "z": -55235,
+        "aimY": 162,
+        "cameraX": -64461,
+        "cameraZ": -55385,
+        "cameraY": 275
+      },
+      {
+        "name": "transition-1000",
+        "x": -63845,
+        "z": -55299,
+        "aimY": 85,
+        "cameraX": -63965,
+        "cameraZ": -55449,
+        "cameraY": 175
+      }
+    ]
+  }
+]

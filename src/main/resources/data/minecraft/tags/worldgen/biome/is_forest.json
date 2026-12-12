@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "backcountry_wilds:montane_forest",
+    "backcountry_wilds:plateau_woodland",
+    "backcountry_wilds:canyon_floor",
+    "backcountry_wilds:northern_mixed_forest",
+    "backcountry_wilds:northern_conifer_forest",
+    "backcountry_wilds:northern_rocky_uplands",
+    "backcountry_wilds:northern_wetland",
+    "backcountry_wilds:high_plateau_woods",
+    "backcountry_wilds:appalachian_forest",
+    "backcountry_wilds:appalachian_cove",
+    "backcountry_wilds:snowy_montane_forest",
+    "backcountry_wilds:snowy_northern_forest",
+    "backcountry_wilds:snowy_ancient_forest",
+    "backcountry_wilds:snowy_appalachian_forest"
+  ]
+}

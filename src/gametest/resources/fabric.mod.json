@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "backcountry_wilds-test",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.owenbard.backcountry_wilds.WildsSummitGameTest",
+      "com.owenbard.backcountry_wilds.GraniteHighlandsGameTest",
+      "com.owenbard.backcountry_wilds.RedCanyonGameTest",
+      "com.owenbard.backcountry_wilds.NorthernForestGameTest",
+      "com.owenbard.backcountry_wilds.NorthernDivideGameTest",
+      "com.owenbard.backcountry_wilds.ConnectedWaterGameTest",
+      "com.owenbard.backcountry_wilds.TerrainUpgradeGameTest",
+      "com.owenbard.backcountry_wilds.TropicalGameTest",
+      "com.owenbard.backcountry_wilds.TropicalTreeGameTest",
+      "com.owenbard.backcountry_wilds.TinyCayGameTest",
+      "com.owenbard.backcountry_wilds.AdvancedTerrainGameTest",
+      "com.owenbard.backcountry_wilds.AdvancedProvinceMigrationGameTest",
+      "com.owenbard.backcountry_wilds.EnvironmentRestorationGameTest",
+      "com.owenbard.backcountry_wilds.PlainsRockGameTest",
+      "com.owenbard.backcountry_wilds.BorderWaterGameTest",
+      "com.owenbard.backcountry_wilds.CascadeGameTest",
+      "com.owenbard.backcountry_wilds.CascadeLushGameTest",
+      "com.owenbard.backcountry_wilds.ProvinceAdjacencyGameTest",
+      "com.owenbard.backcountry_wilds.ReleaseFinalGameTest",
+      "com.owenbard.backcountry_wilds.AncientRainforestGameTest"
+    ],
+    "fabric-client-gametest": [
+      "com.owenbard.backcountry_wilds.BackcountryVisualTest"
+    ]
+  }
+}

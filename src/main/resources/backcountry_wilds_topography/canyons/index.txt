@@ -1,0 +1,30 @@
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+canyon_grand_canyon 208 135 192.3 1838 825 -83.6 Grand Canyon (Bright Angel and the Kaibab), Arizona
+canyon_zion 208 139 115.4 1091 1304 -16.8 Zion Canyon and the Kolob Terrace, Utah
+canyon_canyonlands 208 139 144.2 705 1193 65.5 Canyonlands (Island in the Sky and the Confluence), Utah
+canyon_glen_canyon 208 146 96.2 662 949 -8.3 Glen Canyon and Horseshoe Bend, Arizona
+canyon_goosenecks 208 149 67.3 697 1226 75.5 Goosenecks of the San Juan, Utah
+canyon_bryce 208 143 76.9 704 1931 56.8 Bryce Canyon amphitheatres, Utah
+canyon_de_chelly 208 128 125.0 412 1711 88.3 Canyon de Chelly, Arizona
+canyon_paria 208 132 105.8 499 1317 -62.7 Paria Canyon and Buckskin Gulch, Utah and Arizona
+canyon_capitol_reef 208 128 125.0 778 1618 -77.6 Capitol Reef and the Waterpocket Fold, Utah
+canyon_escalante 208 128 125.0 419 1475 -18.2 Escalante canyons, Utah
+canyon_marble 208 125 144.2 890 943 28.0 Marble Canyon, Arizona
+canyon_cedar_breaks 208 139 57.7 888 2480 82.0 Cedar Breaks, Utah
+canyon_arches 208 139 86.5 332 1305 -47.5 Arches and the Salt Valley, Utah
+canyon_dead_horse 208 149 67.3 644 1196 38.1 Dead Horse Point and the Colorado gooseneck, Utah
+canyon_havasu 208 135 96.2 984 870 18.8 Havasu Canyon, Arizona
+butte_monument_valley 208 128 125.0 426 1560 -87.9 Monument Valley, Arizona and Utah
+butte_valley_of_fire 208 149 67.3 515 551 -53.9 Valley of Fire, Nevada
+butte_sedona 208 135 96.2 781 1272 -64.3 Sedona red rocks, Arizona
+butte_red_rock_nv 208 135 96.2 1218 1127 70.0 Red Rock Canyon, Nevada
+butte_valley_of_the_gods 208 149 67.3 337 1384 -25.2 Valley of the Gods, Utah
+butte_castle_valley 208 143 76.9 796 1341 10.9 Castle Valley and the Fisher Towers, Utah
+desert_spring_mountains 208 135 192.3 2058 1513 -43.1 Spring Mountains (Mount Charleston), Nevada
+desert_henry_mountains 208 127 173.1 1998 1489 86.7 Henry Mountains, Utah
+desert_navajo_mountain 208 146 96.2 1841 1304 -75.3 Navajo Mountain, Utah
+desert_la_sal 208 139 144.2 1830 2020 80.5 La Sal Mountains, Utah
+desert_san_francisco_peaks 208 156 115.4 1679 2150 -38.0 San Francisco Peaks, Arizona
+desert_superstition 208 139 115.4 963 537 29.7 Superstition Mountains, Arizona
+desert_chiricahua 208 125 144.2 1394 1571 -83.0 Chiricahua Mountains, Arizona
+desert_snake_range 208 122 163.5 2121 1809 -73.4 Snake Range (Wheeler Peak), Nevada

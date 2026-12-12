@@ -1,0 +1,831 @@
+{
+  "format": 2,
+  "pieces": [
+    {
+      "id": "ancient_nurse_log",
+      "category": "DEADWOOD",
+      "scale": "MEDIUM",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 24,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          75,
+          260
+        ],
+        "slope": [
+          0,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.2,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            9,
+            2,
+            1
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            0,
+            0,
+            3
+          ],
+          "size": [
+            8,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            3
+          ],
+          "size": [
+            6,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            5,
+            0,
+            -3
+          ],
+          "size": [
+            4,
+            1,
+            3
+          ],
+          "shape": "PATCH",
+          "material": "SHRUB",
+          "optional": 0.65,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ancient_fallen_giant",
+      "category": "DEADWOOD",
+      "scale": "LARGE",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 80,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          75,
+          260
+        ],
+        "slope": [
+          0,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.2,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            21,
+            3,
+            1
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            9,
+            0,
+            5
+          ],
+          "size": [
+            1,
+            1,
+            7
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.8,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -18,
+            0,
+            0
+          ],
+          "size": [
+            3,
+            4,
+            3
+          ],
+          "shape": "ANGULAR",
+          "material": "MOSS_ROCK",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            2,
+            0,
+            5
+          ],
+          "size": [
+            19,
+            1,
+            5
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -8,
+            0,
+            -4
+          ],
+          "size": [
+            14,
+            1,
+            4
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ancient_fern_hollow",
+      "category": "UNDERSTORY",
+      "scale": "MEDIUM",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 24,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          75,
+          260
+        ],
+        "slope": [
+          0,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.2,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            14,
+            1,
+            12
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            13,
+            1,
+            11
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -8,
+            0,
+            6
+          ],
+          "size": [
+            5,
+            1,
+            4
+          ],
+          "shape": "PATCH",
+          "material": "SHRUB",
+          "optional": 0.8,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ancient_mossy_bedrock",
+      "category": "OUTCROP",
+      "scale": "MEDIUM",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 24,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          75,
+          260
+        ],
+        "slope": [
+          0.15,
+          1.1
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": false
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            7,
+            4,
+            5
+          ],
+          "shape": "ROUNDED",
+          "material": "MOSS_ROCK",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            4,
+            0,
+            4
+          ],
+          "size": [
+            6,
+            2,
+            4
+          ],
+          "shape": "LEDGE",
+          "material": "ROCK",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            0,
+            0,
+            7
+          ],
+          "size": [
+            9,
+            1,
+            4
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            -6
+          ],
+          "size": [
+            5,
+            1,
+            4
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ancient_stream_deadfall",
+      "category": "RIPARIAN",
+      "scale": "MEDIUM",
+      "anchor": "STREAM_BANK",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 24,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          75,
+          260
+        ],
+        "slope": [
+          0,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.2,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": true,
+        "requiresVegetation": false
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            8,
+            2,
+            1
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            3,
+            0,
+            4
+          ],
+          "size": [
+            6,
+            1,
+            4
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -4,
+            0,
+            5
+          ],
+          "size": [
+            7,
+            1,
+            4
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ancient_driftwood_cove",
+      "category": "DEADWOOD",
+      "scale": "MEDIUM",
+      "anchor": "STREAM_BANK",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 24,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          64,
+          77
+        ],
+        "slope": [
+          0,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0,
+          0.45
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": true,
+        "requiresVegetation": true
+      },
+      "components": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            13,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -6,
+            0,
+            4
+          ],
+          "size": [
+            7,
+            1,
+            0
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.8,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            7,
+            0,
+            -3
+          ],
+          "size": [
+            6,
+            1,
+            1
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.7,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            0,
+            0,
+            2
+          ],
+          "size": [
+            14,
+            1,
+            5
+          ],
+          "shape": "PATCH",
+          "material": "GRAVEL",
+          "optional": 1,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "ancient_deadfall_scene",
+      "category": "DEADWOOD",
+      "scale": "LARGE",
+      "anchor": "FOREST_FLOOR",
+      "conformity": "MODERATE",
+      "mirror": true,
+      "weight": 2,
+      "rarity": 0.95,
+      "spacing": 80,
+      "burial": [
+        0,
+        1
+      ],
+      "provinces": {
+        "ancient_rainforest": 1
+      },
+      "rules": {
+        "elevation": [
+          75,
+          260
+        ],
+        "slope": [
+          0,
+          0.65
+        ],
+        "curvature": [
+          -10,
+          10
+        ],
+        "moisture": [
+          0.55,
+          1
+        ],
+        "erosion": [
+          0,
+          200
+        ],
+        "exposure": [
+          0,
+          1
+        ],
+        "forest": [
+          0.2,
+          1
+        ],
+        "minimumDrainage": 0,
+        "minimumBank": 0,
+        "requiresWater": false,
+        "requiresVegetation": true
+      },
+      "components": [
+        {
+          "offset": [
+            -12,
+            0,
+            0
+          ],
+          "size": [
+            18,
+            2,
+            1
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            15,
+            0,
+            8
+          ],
+          "size": [
+            15,
+            2,
+            1
+          ],
+          "shape": "LOG",
+          "material": "LOG",
+          "optional": 0.8,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            34,
+            1,
+            18
+          ],
+          "shape": "PATCH",
+          "material": "MOSS",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            -15,
+            0,
+            8
+          ],
+          "size": [
+            18,
+            1,
+            13
+          ],
+          "shape": "PATCH",
+          "material": "FERN",
+          "optional": 1,
+          "roughness": 0.18
+        },
+        {
+          "offset": [
+            20,
+            0,
+            15
+          ],
+          "size": [
+            10,
+            1,
+            8
+          ],
+          "shape": "PATCH",
+          "material": "SHRUB",
+          "optional": 0.7,
+          "roughness": 0.18
+        }
+      ]
+    }
+  ]
+}

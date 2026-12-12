@@ -1,0 +1,3 @@
+# Terrain 24 overlay on ranges23: only these templates change (tools: Ranges24Builder).
+# id width height cellMeters reliefMeters baseMeters axisDeg name
+wind_river 750 308 74.4 1450 2739 -57.4 Wind River Range, Wyoming

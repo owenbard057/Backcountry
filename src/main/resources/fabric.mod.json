@@ -1,27 +1,31 @@
 {
-	"schemaVersion": 1,
-	"id": "backcountry",
-	"version": "${version}",
-	"name": "Backcountry",
-	"description": "Believable, large-scale wilderness world generation built around provinces, gradual transitions, and exploration on foot.",
-	"authors": [
-		"Owen Bard"
-	],
-	"license": "All-Rights-Reserved",
-	"icon": "assets/backcountry/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.owenbard.backcountry.Backcountry"
-		],
-		"client": [
-			"com.owenbard.backcountry.client.BackcountryClient"
-		]
-	},
-	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.2",
-		"java": ">=25",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "backcountry_wilds",
+  "version": "${version}",
+  "name": "Backcountry",
+  "description": "Realistic, large-scale wilderness world generation: mountain ranges built from real topography, long rivers and lakes, and gradual province transitions for exploration on foot.",
+  "authors": [
+    "Owen Bard"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/backcountry_wilds/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.owenbard.backcountry_wilds.Backcountry"
+    ],
+    "client": [
+      "com.owenbard.backcountry_wilds.client.BackcountryClient"
+    ]
+  },
+  "mixins": [
+    "backcountry_wilds.mixins.json",
+    {"config": "backcountry_wilds.client.mixins.json", "environment": "client"}
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
 }

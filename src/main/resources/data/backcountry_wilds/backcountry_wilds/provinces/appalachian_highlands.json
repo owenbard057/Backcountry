@@ -1,0 +1,56 @@
+{
+  "id": "backcountry_wilds:appalachian_highlands",
+  "name": "Appalachian Highlands",
+  "schema_version": 1,
+  "climate": {
+    "temperature": 0.65,
+    "moisture": 0.76
+  },
+  "canopy_density": 0.89,
+  "terrain_targets": {
+    "roughness": 0.3,
+    "valley_scale": 0.65,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      190,
+      236
+    ],
+    "exceptional_peaks": [
+      236,
+      275
+    ],
+    "absolute_terrain_max": 290
+  },
+  "terrain_detail": {
+    "ruggedness": 0.19,
+    "erosion_depth": 8,
+    "gully_depth": 2.5,
+    "ridge_strength": 0.16,
+    "ridge_sharpness": 2,
+    "cliff_strength": 0.12,
+    "talus_strength": 0.14,
+    "warp_strength": 17,
+    "glacial_influence": 0,
+    "rock_resistance": 0.6,
+    "runoff": 0.79,
+    "channel_threshold": 22,
+    "deposition": 0.47,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 670,
+        "amplitude": 2.4
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 158,
+        "amplitude": 1
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 43,
+        "amplitude": 0.22
+      }
+    ]
+  }
+}

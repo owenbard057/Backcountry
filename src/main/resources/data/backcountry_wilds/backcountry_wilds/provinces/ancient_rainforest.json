@@ -1,0 +1,82 @@
+{
+  "id": "backcountry_wilds:ancient_rainforest",
+  "name": "Ancient Rainforest",
+  "status": "playable_alpha",
+  "schema_version": 1,
+  "advanced_terrain": {
+    "recipe": "northern",
+    "enabled": true,
+    "regional_elevation": 90,
+    "mountain_mass_strength": 45,
+    "ridge_strength": 14,
+    "valley_depth": 28,
+    "glacial_influence": 0,
+    "cliff_strength": 0.9,
+    "drainage_density": 0.98,
+    "drainage_incision": 15,
+    "micro_roughness": 1.5
+  },
+  "climate": {
+    "temperature": 0.54,
+    "moisture": 0.98
+  },
+  "canopy_density": 0.98,
+  "inspired_by": [
+    "Olympic Peninsula",
+    "Pacific Northwest coast"
+  ],
+  "identity": "Primeval forest and rugged Pacific coast without a separate alpine range",
+  "terrain_targets": {
+    "roughness": 0.5,
+    "valley_scale": 0.65,
+    "sea_level": 64,
+    "typical_major_peaks": [
+      140,
+      190
+    ],
+    "exceptional_peaks": [
+      190,
+      240
+    ],
+    "absolute_terrain_max": 260
+  },
+  "design_rules": [
+    "scale_before_spectacle",
+    "province_before_biome",
+    "visual_authenticity_over_literal_blocks",
+    "survival_first_world_generation",
+    "natural_transitions"
+  ],
+  "terrain_detail": {
+    "ruggedness": 0.42,
+    "erosion_depth": 17,
+    "gully_depth": 11,
+    "ridge_strength": 0.2,
+    "ridge_sharpness": 3.2,
+    "cliff_strength": 0.9,
+    "talus_strength": 0.65,
+    "warp_strength": 55,
+    "glacial_influence": 0,
+    "rock_resistance": 0.76,
+    "runoff": 0.98,
+    "channel_threshold": 12,
+    "deposition": 0.4,
+    "bands": [
+      {
+        "purpose": "ridge",
+        "wavelength": 310,
+        "amplitude": 10
+      },
+      {
+        "purpose": "weathering",
+        "wavelength": 75,
+        "amplitude": 4
+      },
+      {
+        "purpose": "ledge",
+        "wavelength": 24,
+        "amplitude": 1.6
+      }
+    ]
+  }
+}

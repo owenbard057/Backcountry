@@ -1,0 +1,677 @@
+[
+  {
+    "seed": 8675309,
+    "sites": [
+      {
+        "name": "north-mixed-forest",
+        "x": -68704,
+        "z": -39809,
+        "angle": 0.0,
+        "aimY": 134,
+        "cameraX": -68814,
+        "cameraZ": -39809,
+        "cameraY": 174
+      },
+      {
+        "name": "north-conifer-forest",
+        "x": -67744,
+        "z": -37409,
+        "angle": 0.0,
+        "aimY": 122,
+        "cameraX": -67854,
+        "cameraZ": -37409,
+        "cameraY": 153
+      },
+      {
+        "name": "north-forest-floor",
+        "x": -68704,
+        "z": -39809,
+        "angle": 0.0,
+        "aimY": 128,
+        "cameraX": -68716,
+        "cameraZ": -39809,
+        "cameraY": 129
+      },
+      {
+        "name": "north-ancient-ridge",
+        "x": -65984,
+        "z": -36929,
+        "angle": 0.0,
+        "aimY": 190,
+        "cameraX": -66194,
+        "cameraZ": -36929,
+        "cameraY": 228
+      },
+      {
+        "name": "north-clearing",
+        "x": -68384,
+        "z": -41089,
+        "angle": 0.0,
+        "aimY": 142,
+        "cameraX": -68494,
+        "cameraZ": -41089,
+        "cameraY": 171
+      },
+      {
+        "name": "north-small-lake",
+        "x": -67554,
+        "z": -36842,
+        "angle": 0.0,
+        "aimY": 107,
+        "cameraX": -67794,
+        "cameraZ": -36842,
+        "cameraY": 165
+      },
+      {
+        "name": "north-long-lake",
+        "x": -65640,
+        "z": -36835,
+        "angle": 0.0,
+        "aimY": 179,
+        "cameraX": -65880,
+        "cameraZ": -36835,
+        "cameraY": 237
+      },
+      {
+        "name": "north-inland-sea",
+        "x": -66265,
+        "z": 10197,
+        "angle": -3.0418566969707226,
+        "aimY": 96,
+        "cameraX": -66504,
+        "cameraZ": 10173,
+        "cameraY": 146
+      },
+      {
+        "name": "north-forest-islands",
+        "x": -64844,
+        "z": 11619,
+        "angle": 0.0,
+        "aimY": 109,
+        "cameraX": -65044,
+        "cameraZ": 11619,
+        "cameraY": 159
+      },
+      {
+        "name": "north-rock-islands",
+        "x": -64724,
+        "z": 10363,
+        "angle": -3.049815759863555,
+        "aimY": 114,
+        "cameraX": -64639,
+        "cameraZ": 10371,
+        "cameraY": 119
+      },
+      {
+        "name": "north-gentle-shore",
+        "x": -66444,
+        "z": 10179,
+        "angle": -3.0418566969707226,
+        "aimY": 100,
+        "cameraX": -66255,
+        "cameraZ": 10198,
+        "cameraY": 135
+      },
+      {
+        "name": "north-rocky-shore",
+        "x": -65964,
+        "z": 10659,
+        "angle": 3.082879782688359,
+        "aimY": 100,
+        "cameraX": -65774,
+        "cameraZ": 10648,
+        "cameraY": 134
+      },
+      {
+        "name": "north-pale-cliffs",
+        "x": -35421,
+        "z": -57863,
+        "angle": 3.0254581688734317,
+        "aimY": 112,
+        "cameraX": -35232,
+        "cameraZ": -57885,
+        "cameraY": 134
+      },
+      {
+        "name": "north-wetland",
+        "x": -68384,
+        "z": -39329,
+        "angle": 0.0,
+        "aimY": 131,
+        "cameraX": -68429,
+        "cameraZ": -39329,
+        "cameraY": 148
+      },
+      {
+        "name": "north-river",
+        "x": -68704,
+        "z": -39009,
+        "angle": 0.0,
+        "aimY": 127,
+        "cameraX": -68749,
+        "cameraZ": -39009,
+        "cameraY": 145
+      },
+      {
+        "name": "north-rapids",
+        "x": -66624,
+        "z": -35649,
+        "angle": 0.0,
+        "aimY": 121,
+        "cameraX": -66669,
+        "cameraZ": -35649,
+        "cameraY": 126
+      },
+      {
+        "name": "north-inland-forest",
+        "x": -63424,
+        "z": -39009,
+        "angle": 0.0,
+        "aimY": 116,
+        "cameraX": -63534,
+        "cameraZ": -39009,
+        "cameraY": 153
+      },
+      {
+        "name": "north-transition-granite",
+        "x": -69544,
+        "z": -38729,
+        "angle": 0.0,
+        "aimY": 148,
+        "cameraX": -69754,
+        "cameraZ": -38729,
+        "cameraY": 221
+      },
+      {
+        "name": "north-transition-red",
+        "x": -67304,
+        "z": -34569,
+        "angle": 0.0,
+        "aimY": 106,
+        "cameraX": -67514,
+        "cameraZ": -34569,
+        "cameraY": 188
+      },
+      {
+        "name": "granite-preservation",
+        "x": -64000,
+        "z": -49664,
+        "angle": 0.0,
+        "aimY": 152,
+        "cameraX": -64210,
+        "cameraZ": -49664,
+        "cameraY": 251
+      },
+      {
+        "name": "red-preservation",
+        "x": -64000,
+        "z": -64000,
+        "angle": 0.0,
+        "aimY": 147,
+        "cameraX": -64210,
+        "cameraZ": -64000,
+        "cameraY": 202
+      },
+      {
+        "name": "granite-rock-shrubs",
+        "x": -21039,
+        "z": -20361,
+        "angle": 0.0,
+        "aimY": 363,
+        "cameraX": -21061,
+        "cameraZ": -20361,
+        "cameraY": 377
+      }
+    ]
+  },
+  {
+    "seed": -271828,
+    "sites": [
+      {
+        "name": "north-mixed-forest",
+        "x": -66713,
+        "z": -36306,
+        "angle": 0.0,
+        "aimY": 126,
+        "cameraX": -66823,
+        "cameraZ": -36306,
+        "cameraY": 162
+      },
+      {
+        "name": "north-conifer-forest",
+        "x": -66233,
+        "z": -37746,
+        "angle": 0.0,
+        "aimY": 102,
+        "cameraX": -66343,
+        "cameraZ": -37746,
+        "cameraY": 133
+      },
+      {
+        "name": "north-forest-floor",
+        "x": -66713,
+        "z": -36466,
+        "angle": 0.0,
+        "aimY": 131,
+        "cameraX": -66725,
+        "cameraZ": -36466,
+        "cameraY": 131
+      },
+      {
+        "name": "north-ancient-ridge",
+        "x": -60793,
+        "z": -40306,
+        "angle": 0.0,
+        "aimY": 191,
+        "cameraX": -61003,
+        "cameraZ": -40306,
+        "cameraY": 242
+      },
+      {
+        "name": "north-clearing",
+        "x": -65113,
+        "z": -36466,
+        "angle": 0.0,
+        "aimY": 117,
+        "cameraX": -65223,
+        "cameraZ": -36466,
+        "cameraY": 152
+      },
+      {
+        "name": "north-small-lake",
+        "x": -62177,
+        "z": -40503,
+        "angle": 0.0,
+        "aimY": 123,
+        "cameraX": -62417,
+        "cameraZ": -40503,
+        "cameraY": 180
+      },
+      {
+        "name": "north-long-lake",
+        "x": -65622,
+        "z": -6357,
+        "angle": 0.0,
+        "aimY": 93,
+        "cameraX": -65862,
+        "cameraZ": -6357,
+        "cameraY": 151
+      },
+      {
+        "name": "north-inland-sea",
+        "x": -64295,
+        "z": -35213,
+        "angle": 2.9926138979254726,
+        "aimY": 97,
+        "cameraX": -64532,
+        "cameraZ": -35177,
+        "cameraY": 143
+      },
+      {
+        "name": "north-forest-islands",
+        "x": -62689,
+        "z": -35546,
+        "angle": 3.056849589669279,
+        "aimY": 113,
+        "cameraX": -62490,
+        "cameraZ": -35563,
+        "cameraY": 160
+      },
+      {
+        "name": "north-rock-islands",
+        "x": -63265,
+        "z": -35898,
+        "angle": -3.0257802381893772,
+        "aimY": 114,
+        "cameraX": -63181,
+        "cameraZ": -35888,
+        "cameraY": 120
+      },
+      {
+        "name": "north-gentle-shore",
+        "x": -64633,
+        "z": -34706,
+        "angle": 2.8632094109620754,
+        "aimY": 100,
+        "cameraX": -64450,
+        "cameraZ": -34758,
+        "cameraY": 136
+      },
+      {
+        "name": "north-rocky-shore",
+        "x": -63513,
+        "z": -36306,
+        "angle": -2.8633954543812994,
+        "aimY": 100,
+        "cameraX": -63330,
+        "cameraZ": -36254,
+        "cameraY": 135
+      },
+      {
+        "name": "north-pale-cliffs",
+        "x": -38625,
+        "z": -59439,
+        "angle": 2.7055466798625543,
+        "aimY": 116,
+        "cameraX": -38453,
+        "cameraZ": -59519,
+        "cameraY": 135
+      },
+      {
+        "name": "north-wetland",
+        "x": -66713,
+        "z": -36306,
+        "angle": 0.0,
+        "aimY": 119,
+        "cameraX": -66758,
+        "cameraZ": -36306,
+        "cameraY": 136
+      },
+      {
+        "name": "north-river",
+        "x": -65753,
+        "z": -37586,
+        "angle": 0.0,
+        "aimY": 81,
+        "cameraX": -65798,
+        "cameraZ": -37586,
+        "cameraY": 99
+      },
+      {
+        "name": "north-rapids",
+        "x": -64766,
+        "z": 91332,
+        "angle": 0.0,
+        "aimY": 143,
+        "cameraX": -64811,
+        "cameraZ": 91332,
+        "cameraY": 154
+      },
+      {
+        "name": "north-inland-forest",
+        "x": -15496,
+        "z": 59988,
+        "angle": 0.0,
+        "aimY": 150,
+        "cameraX": -15606,
+        "cameraZ": 59988,
+        "cameraY": 182
+      },
+      {
+        "name": "north-transition-granite",
+        "x": -64397,
+        "z": 13355,
+        "angle": 0.0,
+        "aimY": 251,
+        "cameraX": -64607,
+        "cameraZ": 13355,
+        "cameraY": 322
+      },
+      {
+        "name": "north-transition-red",
+        "x": -67393,
+        "z": -36986,
+        "angle": 0.0,
+        "aimY": 124,
+        "cameraX": -67603,
+        "cameraZ": -36986,
+        "cameraY": 186
+      },
+      {
+        "name": "granite-preservation",
+        "x": -64000,
+        "z": 3584,
+        "angle": 0.0,
+        "aimY": 123,
+        "cameraX": -64210,
+        "cameraZ": 3584,
+        "cameraY": 198
+      },
+      {
+        "name": "red-preservation",
+        "x": -64000,
+        "z": -64000,
+        "angle": 0.0,
+        "aimY": 98,
+        "cameraX": -64210,
+        "cameraZ": -64000,
+        "cameraY": 174
+      },
+      {
+        "name": "granite-rock-shrubs",
+        "x": -18457,
+        "z": 19106,
+        "angle": 0.0,
+        "aimY": 367,
+        "cameraX": -18479,
+        "cameraZ": 19106,
+        "cameraY": 382
+      }
+    ]
+  },
+  {
+    "seed": 314159265,
+    "sites": [
+      {
+        "name": "north-mixed-forest",
+        "x": -67202,
+        "z": -60118,
+        "angle": 0.0,
+        "aimY": 146,
+        "cameraX": -67312,
+        "cameraZ": -60118,
+        "cameraY": 177
+      },
+      {
+        "name": "north-conifer-forest",
+        "x": -65922,
+        "z": -55798,
+        "angle": 0.0,
+        "aimY": 180,
+        "cameraX": -66032,
+        "cameraZ": -55798,
+        "cameraY": 202
+      },
+      {
+        "name": "north-forest-floor",
+        "x": -67202,
+        "z": -60118,
+        "angle": 0.0,
+        "aimY": 140,
+        "cameraX": -67214,
+        "cameraZ": -60118,
+        "cameraY": 140
+      },
+      {
+        "name": "north-ancient-ridge",
+        "x": -61442,
+        "z": -54518,
+        "angle": 0.0,
+        "aimY": 186,
+        "cameraX": -61652,
+        "cameraZ": -54518,
+        "cameraY": 228
+      },
+      {
+        "name": "north-clearing",
+        "x": -66722,
+        "z": -58358,
+        "angle": 0.0,
+        "aimY": 133,
+        "cameraX": -66832,
+        "cameraZ": -58358,
+        "cameraY": 163
+      },
+      {
+        "name": "north-small-lake",
+        "x": -65655,
+        "z": -62169,
+        "angle": 0.0,
+        "aimY": 91,
+        "cameraX": -65895,
+        "cameraZ": -62169,
+        "cameraY": 156
+      },
+      {
+        "name": "north-long-lake",
+        "x": -67577,
+        "z": -11695,
+        "angle": 0.0,
+        "aimY": 101,
+        "cameraX": -67817,
+        "cameraZ": -11695,
+        "cameraY": 159
+      },
+      {
+        "name": "north-inland-sea",
+        "x": -64626,
+        "z": -58557,
+        "angle": 2.922664353713768,
+        "aimY": 96,
+        "cameraX": -64861,
+        "cameraZ": -58505,
+        "cameraY": 143
+      },
+      {
+        "name": "north-forest-islands",
+        "x": -60482,
+        "z": -60758,
+        "angle": 0.0,
+        "aimY": 110,
+        "cameraX": -60682,
+        "cameraZ": -60758,
+        "cameraY": 159
+      },
+      {
+        "name": "north-rock-islands",
+        "x": -63562,
+        "z": -58942,
+        "angle": 3.0101935291289657,
+        "aimY": 104,
+        "cameraX": -63478,
+        "cameraZ": -58953,
+        "cameraY": 119
+      },
+      {
+        "name": "north-gentle-shore",
+        "x": -64802,
+        "z": -58678,
+        "angle": 2.976187573141752,
+        "aimY": 100,
+        "cameraX": -64615,
+        "cameraZ": -58709,
+        "cameraY": 135
+      },
+      {
+        "name": "north-rocky-shore",
+        "x": -64322,
+        "z": -58678,
+        "angle": 2.943887040613504,
+        "aimY": 100,
+        "cameraX": -64136,
+        "cameraZ": -58715,
+        "cameraY": 169
+      },
+      {
+        "name": "north-pale-cliffs",
+        "x": -15432,
+        "z": -32633,
+        "angle": 2.6218905823291907,
+        "aimY": 133,
+        "cameraX": -15267,
+        "cameraZ": -32727,
+        "cameraY": 135
+      },
+      {
+        "name": "north-wetland",
+        "x": -66562,
+        "z": -57398,
+        "angle": 0.0,
+        "aimY": 98,
+        "cameraX": -66607,
+        "cameraZ": -57398,
+        "cameraY": 115
+      },
+      {
+        "name": "north-river",
+        "x": -67202,
+        "z": -58678,
+        "angle": 0.0,
+        "aimY": 102,
+        "cameraX": -67247,
+        "cameraZ": -58678,
+        "cameraY": 118
+      },
+      {
+        "name": "north-rapids",
+        "x": -57028,
+        "z": 13033,
+        "angle": 0.0,
+        "aimY": 119,
+        "cameraX": -57073,
+        "cameraZ": 13033,
+        "cameraY": 128
+      },
+      {
+        "name": "north-inland-forest",
+        "x": -62782,
+        "z": -12643,
+        "angle": 0.0,
+        "aimY": 138,
+        "cameraX": -62892,
+        "cameraZ": -12643,
+        "cameraY": 160
+      },
+      {
+        "name": "north-transition-granite",
+        "x": -67722,
+        "z": -60798,
+        "angle": 0.0,
+        "aimY": 226,
+        "cameraX": -67932,
+        "cameraZ": -60798,
+        "cameraY": 296
+      },
+      {
+        "name": "north-transition-red",
+        "x": -66762,
+        "z": -62718,
+        "angle": 0.0,
+        "aimY": 115,
+        "cameraX": -66972,
+        "cameraZ": -62718,
+        "cameraY": 202
+      },
+      {
+        "name": "granite-preservation",
+        "x": -64000,
+        "z": -51712,
+        "angle": 0.0,
+        "aimY": 144,
+        "cameraX": -64210,
+        "cameraZ": -51712,
+        "cameraY": 217
+      },
+      {
+        "name": "red-preservation",
+        "x": -57856,
+        "z": -53760,
+        "angle": 0.0,
+        "aimY": 182,
+        "cameraX": -58066,
+        "cameraZ": -53760,
+        "cameraY": 264
+      },
+      {
+        "name": "granite-rock-shrubs",
+        "x": -21057,
+        "z": 5519,
+        "angle": 0.0,
+        "aimY": 359,
+        "cameraX": -21079,
+        "cameraZ": 5519,
+        "cameraY": 360
+      }
+    ]
+  }
+]
